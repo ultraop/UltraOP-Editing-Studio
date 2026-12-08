@@ -1,0 +1,7 @@
+PASS: catalog categories, search, workspace isolation, 48 CTA controls, PNG/WAV/OBJ, Lua syntax and references, five DRFX archives.
+Counts: {('Shared', 'Effects'): 40, ('Shared', 'Titles'): 44, ('Shared', 'Transitions'): 8, ('Shared', 'SFX'): 226, ('Minecraft', 'Titles'): 126, ('Roblox', 'Titles'): 126, ('Minecraft', 'PNG'): 112, ('Roblox', 'PNG'): 112, ('Shared', '3D'): 5, ('Creator', 'Titles'): 56, ('Creator', 'PNG'): 12, ('Minecraft', '3D'): 100, ('Roblox', '3D'): 100}
+Native templates: 400 Lua expressions: 565 Total entries: 1067
+NOT RUN: Resolve import/render, Windows, actual official logos, live GitHub download.
+PASS: Tk GUI 3 workspaces, main category and platform subcategory filters (Linux/Xvfb).
+PASS: 400 control manifests, top picks sorting and workspace isolation, favorites, PNG resize/rotate/tint/opacity and original preservation.
+Published control declarations: 8114 Featured: 29
