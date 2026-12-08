@@ -1,0 +1,37 @@
+{
+  "source": "https://github.com/Calinou/kenney-interface-sounds/tree/4596a49eaf5a533948d49a47467f606bcdea70ff",
+  "original": "https://kenney.nl/assets/interface-sounds",
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "path": "assets/SFX/Kenney Interface/click/Kenney - click 001.wav",
+      "source": "addons/kenney_interface_sounds/click_001.wav",
+      "git_blob_sha": "f7378a24b790c2ee6340db66c849e617bd315966",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "assets/SFX/Kenney Interface/confirmation/Kenney - confirmation 001.wav",
+      "source": "addons/kenney_interface_sounds/confirmation_001.wav",
+      "git_blob_sha": "57b0731148815280947db27a3015c483c3fa24e7",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "assets/SFX/Kenney Interface/glitch/Kenney - glitch 001.wav",
+      "source": "addons/kenney_interface_sounds/glitch_001.wav",
+      "git_blob_sha": "54e529da11a8fda74d6b70f03d1e0437f1a87519",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "assets/SFX/Kenney Interface/switch/Kenney - switch 001.wav",
+      "source": "addons/kenney_interface_sounds/switch_001.wav",
+      "git_blob_sha": "d88108d1c6ae984c58d9f808832446b2f79e1918",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "assets/SFX/Kenney Interface/glass/Kenney - glass 001.wav",
+      "source": "addons/kenney_interface_sounds/glass_001.wav",
+      "git_blob_sha": "1babf78e6f0a5f117d9475b2068739e7fb62e0c8",
+      "license": "CC0-1.0"
+    }
+  ]
+}

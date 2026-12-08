@@ -1,0 +1,16 @@
+{
+  "minecraft": {
+    "java": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+    "bedrock": "https://github.com/Mojang/bedrock-samples/releases",
+    "usage": "https://www.minecraft.net/en-us/usage-guidelines",
+    "distribution": "local extraction only"
+  },
+  "audio": {
+    "interface": "https://kenney.nl/assets/interface-sounds",
+    "impact": "https://kenney.nl/assets/impact-sounds",
+    "license": "CC0-1.0"
+  },
+  "workflow": {
+    "documentation": "https://wheheohu.github.io/bmd_doc/workflow/WorkflowIntegration"
+  }
+}
