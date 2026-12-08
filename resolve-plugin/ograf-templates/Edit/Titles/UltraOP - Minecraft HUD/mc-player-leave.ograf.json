@@ -1,0 +1,123 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-player-leave",
+  "version": "1.0.0",
+  "name": "Player Leave Notification \u2014 UltraOP",
+  "description": "Authentic Minecraft translucent chat & system notification line.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-player-leave.js",
+  "v_bmd": {
+    "duration": 4.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 280
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 320
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "rankTag": {
+        "type": "string",
+        "title": "Rank / Prefix",
+        "gddType": "single-line",
+        "default": ""
+      },
+      "playerName": {
+        "type": "string",
+        "title": "Player Name",
+        "gddType": "single-line",
+        "default": ""
+      },
+      "message": {
+        "type": "string",
+        "title": "Chat / System Message",
+        "gddType": "single-line",
+        "default": "Herobrine left the game"
+      },
+      "tagColor": {
+        "type": "string",
+        "title": "Rank Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffff55"
+      },
+      "playerColor": {
+        "type": "string",
+        "title": "Player Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#55ffff"
+      },
+      "msgColor": {
+        "type": "string",
+        "title": "Message Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffff55"
+      },
+      "bgColor": {
+        "type": "string",
+        "title": "Chat Box Background",
+        "gddType": "color-rrggbbaa",
+        "pattern": "^#[0-9a-f]{8}$",
+        "default": "#00000088"
+      },
+      "fontSize": {
+        "type": "integer",
+        "title": "Font Size (px)",
+        "minimum": 14,
+        "maximum": 52,
+        "default": 26
+      },
+      "posX": {
+        "type": "integer",
+        "title": "Position X (px)",
+        "minimum": 0,
+        "maximum": 800,
+        "default": 48
+      },
+      "posY": {
+        "type": "integer",
+        "title": "Bottom Offset (px)",
+        "minimum": 20,
+        "maximum": 800,
+        "default": 160
+      }
+    },
+    "required": [
+      "message"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

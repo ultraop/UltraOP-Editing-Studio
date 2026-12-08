@@ -1,0 +1,104 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-coords-day",
+  "version": "1.0.0",
+  "name": "Coordinates & Day Counter \u2014 UltraOP",
+  "description": "Clean F3-inspired Minecraft coordinates, biome, and Day Counter HUD.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-coords-day.js",
+  "v_bmd": {
+    "duration": 5.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 350
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 350
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "dayText": {
+        "type": "string",
+        "title": "Day Counter",
+        "gddType": "single-line",
+        "default": "DAY 42"
+      },
+      "xyzText": {
+        "type": "string",
+        "title": "Coordinates",
+        "gddType": "single-line",
+        "default": "XYZ: 142 / 64 / -890"
+      },
+      "biomeText": {
+        "type": "string",
+        "title": "Biome / Dimension",
+        "gddType": "single-line",
+        "default": "Overworld \u2022 Snowy Taiga"
+      },
+      "accentColor": {
+        "type": "string",
+        "title": "Accent Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#55ff55"
+      },
+      "bgColor": {
+        "type": "string",
+        "title": "Panel Background",
+        "gddType": "color-rrggbbaa",
+        "pattern": "^#[0-9a-f]{8}$",
+        "default": "#0f172acc"
+      },
+      "corner": {
+        "type": "string",
+        "title": "Corner",
+        "gddType": "select",
+        "enum": [
+          "tl",
+          "tr"
+        ],
+        "gddOptions": {
+          "labels": {
+            "tl": "Top Left",
+            "tr": "Top Right"
+          }
+        },
+        "default": "tl"
+      }
+    },
+    "required": [
+      "dayText"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

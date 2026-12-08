@@ -1,0 +1,103 @@
+--[[--
+UltraOP Pixel Crisp Scaler Fuse
+Strict Nearest-Neighbor scaling for Minecraft & pixel-art overlays without blurry interpolation.
+--]]--
+
+FuRegisterClass("UltraOPPixelCrispScaler", CT_Tool, {
+	REGS_Name = "Pixel Crisp Scaler — UltraOP",
+	REGS_Category = "UltraOP\\Minecraft & Pixel Art",
+	REGS_OpIconString = "UPX",
+	REGS_OpDescription = "Nearest-neighbor pixel-art scaling and positioning with zero anti-alias blur.",
+	REGS_Company = "UltraOP",
+	REG_Version = 100,
+})
+
+PixelScalerParams = [[
+	float scale;
+	float pos[2];
+	int srcSize[2];
+	int compOrder;
+]]
+
+PixelScalerKernel = [[
+__KERNEL__ void PixelCrispKernel(__CONSTANTREF__ PixelScalerParams *params, __TEXTURE2D__ src, __TEXTURE2D_WRITE__ dst) {
+	DEFINE_KERNEL_ITERATORS_XY(x, y)
+	if (x >= params->srcSize[0] || y >= params->srcSize[1]) return;
+
+	float w = (float)params->srcSize[0];
+	float h = (float)params->srcSize[1];
+	float s = _fmaxf(params->scale, 0.01f);
+
+	float cx = params->pos[0] * w;
+	float cy = params->pos[1] * h;
+	float sx = ((float)x - cx) / s + 0.5f * w;
+	float sy = ((float)y - cy) / s + 0.5f * h;
+
+	int ix = (int)_floorf(sx);
+	int iy = (int)_floorf(sy);
+
+	if (ix < 0 || ix >= params->srcSize[0] || iy < 0 || iy >= params->srcSize[1]) {
+		_tex2DVec4Write(dst, x, y, make_float4(0.0f, 0.0f, 0.0f, 0.0f));
+		return;
+	}
+
+	float4 col = _tex2DVecN(src, (float)ix + 0.5f, (float)iy + 0.5f, params->compOrder);
+	_tex2DVec4Write(dst, x, y, col);
+}
+]]
+
+function Create()
+	InScale = self:AddInput("Integer Scale Factor", "Scale", {
+		LINKID_DataType = "Number",
+		INPID_InputControl = "SliderControl",
+		INP_Default = 4.0,
+		INP_MinScale = 1.0,
+		INP_MaxScale = 16.0,
+		INP_Integer = true,
+	})
+	InPos = self:AddInput("Position", "Position", {
+		LINKID_DataType = "Point",
+		INPID_InputControl = "OffsetControl",
+		INPID_PreviewControl = "CrosshairControl",
+		INP_DefaultX = 0.5,
+		INP_DefaultY = 0.5,
+	})
+	InImage = self:AddInput("Input", "Input", {
+		LINKID_DataType = "Image",
+		LINK_Main = 1,
+	})
+	OutImage = self:AddOutput("Output", "Output", {
+		LINKID_DataType = "Image",
+		LINK_Main = 1,
+	})
+end
+
+function Process(req)
+	local img = InImage:GetValue(req)
+	if img == nil then
+		OutImage:Set(req, nil)
+		return
+	end
+	local dst = Image({ IMG_Like = img })
+	local pos = InPos:GetValue(req)
+	local scale = InScale:GetValue(req).Value
+
+	local node = DVIPComputeNode(req, "PixelCrispKernel", PixelScalerKernel, "PixelScalerParams", PixelScalerParams)
+	if node then
+		local params = node:GetParamBlock(PixelScalerParams)
+		params.scale = scale
+		params.pos[0] = pos.X
+		params.pos[1] = pos.Y
+		params.srcSize[0] = img.DataWindow:Width()
+		params.srcSize[1] = img.DataWindow:Height()
+		params.compOrder = img:IsMask() and 1 or 15
+		node:SetParamBlock(params)
+		node:AddInput("src", img)
+		node:AddOutput("dst", dst)
+		if node:RunSession(req) then
+			OutImage:Set(req, dst)
+			return
+		end
+	end
+	OutImage:Set(req, img)
+end

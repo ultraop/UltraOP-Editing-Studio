@@ -1,0 +1,119 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-boss-bar",
+  "version": "1.0.0",
+  "name": "Minecraft Boss Health Bar \u2014 UltraOP",
+  "description": "Authentic segmented Minecraft Boss Health Bar with animated HP drain.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-boss-bar.js",
+  "v_bmd": {
+    "duration": 5.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 400
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 350
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "bossName": {
+        "type": "string",
+        "title": "Boss Name",
+        "gddType": "single-line",
+        "default": "ENDER DRAGON"
+      },
+      "startHealth": {
+        "type": "number",
+        "title": "Start HP (%)",
+        "minimum": 0,
+        "maximum": 100,
+        "default": 100
+      },
+      "endHealth": {
+        "type": "number",
+        "title": "End HP (%)",
+        "minimum": 0,
+        "maximum": 100,
+        "default": 28
+      },
+      "barColor": {
+        "type": "string",
+        "title": "Bar Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#c026d3"
+      },
+      "notches": {
+        "type": "string",
+        "title": "Segments",
+        "gddType": "select",
+        "enum": [
+          "1",
+          "6",
+          "10",
+          "12",
+          "20"
+        ],
+        "gddOptions": {
+          "labels": {
+            "1": "Smooth",
+            "6": "6 Notches",
+            "10": "10 Notches",
+            "12": "12 Notches",
+            "20": "20 Notches"
+          }
+        },
+        "default": "10"
+      },
+      "topOffset": {
+        "type": "integer",
+        "title": "Top Offset (px)",
+        "minimum": 10,
+        "maximum": 400,
+        "default": 38
+      },
+      "widthPx": {
+        "type": "integer",
+        "title": "Bar Width (px)",
+        "minimum": 300,
+        "maximum": 1200,
+        "default": 640
+      }
+    },
+    "required": [
+      "bossName"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

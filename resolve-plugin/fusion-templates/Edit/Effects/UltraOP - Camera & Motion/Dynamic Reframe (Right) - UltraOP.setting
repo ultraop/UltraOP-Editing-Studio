@@ -1,0 +1,128 @@
+{
+	Tools = ordered() {
+		Cam_026_Dynamic_Reframe_Right = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Reframes 16:9 action cleanly toward right subject.", },
+				MainInput1 = InstanceInput { SourceOp = "CamXf", Source = "Input", },
+				InputZoomScale = InstanceInput { SourceOp = "AnimZoom", Source = "Scale", Name = "Intensity / Zoom Delta", Default = 0.3, },
+				InputSpeed = InstanceInput { SourceOp = "AnimZoom", Source = "TimeScale", Name = "Animation Speed", Default = 1.0, },
+				InputEaseIn = InstanceInput { SourceOp = "AnimZoom", Source = "EaseIn", Name = "Ease In", },
+				InputEaseOut = InstanceInput { SourceOp = "AnimZoom", Source = "EaseOut", Name = "Ease Out", },
+				InputPivot = InstanceInput { SourceOp = "CamXf", Source = "Pivot", Name = "Pivot Point", },
+				InputCenter = InstanceInput { SourceOp = "CamXf", Source = "Center", Name = "Target Position", },
+				InputEdges = InstanceInput { SourceOp = "CamXf", Source = "Edges", Name = "Edge Handling (3=Mirror)", Default = 3, },
+				InputBlur = InstanceInput { SourceOp = "CamXf", Source = "MotionBlur", Name = "Motion Blur", Default = 1, },
+				InputShutter = InstanceInput { SourceOp = "CamXf", Source = "ShutterAngle", Name = "Shutter Angle", Default = 180, },
+				InputBlend = InstanceInput { SourceOp = "CamXf", Source = "Blend", Name = "Effect Blend / Opacity", Default = 1.0, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "CamXf",
+					Source = "Output",
+				},
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				AnimZoom = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quart" }, },
+						EaseOut = Input { Value = FuID { "Quart" }, },
+						Lookup = Input {
+							SourceOp = "AnimZoomLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.3, },
+						Offset = Input { Value = 1.15, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimZoomLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				AnimAngle = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quart" }, },
+						EaseOut = Input { Value = FuID { "Quart" }, },
+						Lookup = Input {
+							SourceOp = "AnimAngleLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.0, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimAngleLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				AnimPan = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quart" }, },
+						EaseOut = Input { Value = FuID { "Quart" }, },
+						Lookup = Input {
+							SourceOp = "AnimPanLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 1.0, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimPanLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				CamXf = Transform {
+					NameSet = true,
+					Inputs = {
+						Size = Input { SourceOp = "AnimZoom", Source = "Value", },
+						Center = Input { Expression = "Point(0.5 + (-0.18) * (1 - AnimPan.Value), 0.5 + (0.0) * (1 - AnimPan.Value))", },
+						Angle = Input { SourceOp = "AnimAngle", Source = "Value", },
+						Edges = Input { Value = 3, },
+						MotionBlur = Input { Value = 1, },
+						Quality = Input { Value = 4, },
+						ShutterAngle = Input { Value = 180, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "Cam_026_Dynamic_Reframe_Right"
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-lifesteal-ban",
+  "version": "1.0.0",
+  "name": "SMP Banish / Elimination Banner \u2014 UltraOP",
+  "description": "Minecraft SMP Storytelling motion graphic with pixel border & replaceable PNG.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-lifesteal-ban.js",
+  "v_bmd": {
+    "duration": 4.8
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 420
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 380
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "heading": {
+        "type": "string",
+        "title": "Title",
+        "gddType": "single-line",
+        "default": "PLAYER BANISHED"
+      },
+      "subtitle": {
+        "type": "string",
+        "title": "Subtitle / Details",
+        "gddType": "single-line",
+        "default": "0 Hearts Remaining"
+      },
+      "iconPreset": {
+        "type": "string",
+        "title": "Pixel Icon",
+        "gddType": "select",
+        "enum": [
+          "sword",
+          "diamond",
+          "emerald",
+          "totem",
+          "nether_star",
+          "creeper",
+          "skull"
+        ],
+        "gddOptions": {
+          "labels": {
+            "sword": "Sword",
+            "diamond": "Diamond",
+            "emerald": "Emerald",
+            "totem": "Totem",
+            "nether_star": "Nether Star",
+            "creeper": "Creeper",
+            "skull": "Skull"
+          }
+        },
+        "default": "diamond"
+      },
+      "customImage": {
+        "type": "string",
+        "title": "Replace Skin / Item PNG (Optional)",
+        "gddType": "file-path/image-path",
+        "default": ""
+      },
+      "accentColor": {
+        "type": "string",
+        "title": "Accent Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#dc2626"
+      },
+      "panelColor": {
+        "type": "string",
+        "title": "Card Background",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#09090b"
+      },
+      "position": {
+        "type": "string",
+        "title": "Placement",
+        "gddType": "select",
+        "enum": [
+          "bottom",
+          "top",
+          "center"
+        ],
+        "gddOptions": {
+          "labels": {
+            "bottom": "Bottom Third",
+            "top": "Top Banner",
+            "center": "Center Spotlight"
+          }
+        },
+        "default": "bottom"
+      }
+    },
+    "required": [
+      "heading"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

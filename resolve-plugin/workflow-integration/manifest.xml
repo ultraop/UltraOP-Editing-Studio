@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackmagicDesign>
+    <Plugin>
+        <Id>com.ultraop.editingstudio</Id>
+        <Name>UltraOP Editing Studio</Name>
+        <Version>1.0.0</Version>
+        <Description>All-in-One Gaming Editing Studio &amp; Asset Browser for DaVinci Resolve 21</Description>
+        <FilePath>main.js</FilePath>
+    </Plugin>
+</BlackmagicDesign>

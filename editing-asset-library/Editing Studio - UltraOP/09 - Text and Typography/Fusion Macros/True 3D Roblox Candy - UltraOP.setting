@@ -1,0 +1,111 @@
+{
+	Tools = ordered() {
+		FT_010_True_3D_Roblox_Candy = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Playful glossy 3D title.", },
+				InputText = InstanceInput { SourceOp = "Title3D", Source = "StyledText", Name = "Text Content", },
+				InputFont = InstanceInput { SourceOp = "Title3D", Source = "Font", Name = "Font Family", },
+				InputStyle = InstanceInput { SourceOp = "Title3D", Source = "Style", Name = "Font Style", },
+				InputSize = InstanceInput { SourceOp = "Title3D", Source = "Size", Name = "Text Size", Default = 1.320, },
+				InputExtrude = InstanceInput { SourceOp = "Title3D", Source = "ExtrusionDepth", Name = "3D Extrusion Depth", Default = 0.15, },
+				InputBevel = InstanceInput { SourceOp = "Title3D", Source = "BevelDepth", Name = "Bevel Depth", Default = 0.018, },
+				InputRotY = InstanceInput { SourceOp = "Title3D", Source = "Transform3DOp.Rotate.Y", Name = "3D Orbit Y", Default = 0, },
+				InputSpeed = InstanceInput { SourceOp = "AnimTitleScale", Source = "TimeScale", Name = "Entrance Speed", Default = 1.0, },
+				InputGlow = InstanceInput { SourceOp = "TitleGlow", Source = "Gain", Name = "Lighting Glow", Default = 0.45, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "TitleGlow", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				AnimTitleScale = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Back" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "AnimTitleScaleLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.45, },
+						Offset = Input { Value = 0.55, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimTitleScaleLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				Title3D = Text3D {
+					NameSet = true,
+					Inputs = {
+						StyledText = Input { Value = "STAGE 100!", },
+						Font = Input { Value = "Montserrat", },
+						Style = Input { Value = "ExtraBold", },
+						Size = Input { Value = 1.320, },
+						Extrusion = Input { Value = 1, },
+						ExtrusionDepth = Input { Value = 0.15, },
+						BevelDepth = Input { Value = 0.018, },
+						BevelWidth = Input { Value = 0.014, },
+						["Transform3DOp.Scale.X"] = Input { SourceOp = "AnimTitleScale", Source = "Value", },
+						["Transform3DOp.Scale.Y"] = Input { SourceOp = "AnimTitleScale", Source = "Value", },
+						["Transform3DOp.Scale.Z"] = Input { SourceOp = "AnimTitleScale", Source = "Value", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+				KeyLight = DirectionalLight {
+					NameSet = true,
+					Inputs = {
+						["Transform3DOp.Rotate.X"] = Input { Value = -28, },
+						["Transform3DOp.Rotate.Y"] = Input { Value = 32, },
+						Red = Input { Value = 1.0, },
+						Green = Input { Value = 0.35, },
+						Blue = Input { Value = 0.75, },
+						Intensity = Input { Value = 1.25, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, -80 }, },
+				},
+				MergeScene = Merge3D {
+					NameSet = true,
+					Inputs = {
+						SceneInput1 = Input { SourceOp = "Title3D", Source = "Output", },
+						SceneInput2 = Input { SourceOp = "KeyLight", Source = "Output", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 140, 16 }, },
+				},
+				Render3D = Renderer3D {
+					NameSet = true,
+					Inputs = {
+						UseFrameFormatSettings = Input { Value = 1, },
+						SceneInput = Input { SourceOp = "MergeScene", Source = "Output", },
+						RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+						["RendererOpenGL.LightingEnabled"] = Input { Value = 1, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 280, 16 }, },
+				},
+				TitleGlow = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "Render3D", Source = "Output", },
+						Threshold = Input { Value = 0.5, },
+						Gain = Input { Value = 0.45, },
+						XGlowSize = Input { Value = 14.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 420, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "FT_010_True_3D_Roblox_Candy"
+}

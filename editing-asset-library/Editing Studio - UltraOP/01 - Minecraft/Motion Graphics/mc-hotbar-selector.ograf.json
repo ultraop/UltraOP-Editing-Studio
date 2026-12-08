@@ -1,0 +1,88 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-hotbar-selector",
+  "version": "1.0.0",
+  "name": "Minecraft Hotbar Selector \u2014 UltraOP",
+  "description": "9-slot pixel-accurate hotbar with animated selector highlight & held-item tooltip.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-hotbar-selector.js",
+  "v_bmd": {
+    "duration": 4.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 300
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 300
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "activeSlot": {
+        "type": "integer",
+        "title": "Target Slot (1-9)",
+        "minimum": 1,
+        "maximum": 9,
+        "default": 3
+      },
+      "startSlot": {
+        "type": "integer",
+        "title": "Start Slot (1-9)",
+        "minimum": 1,
+        "maximum": 9,
+        "default": 1
+      },
+      "itemLabel": {
+        "type": "string",
+        "title": "Held Item Tooltip",
+        "gddType": "single-line",
+        "default": "Sharpness V Diamond Sword"
+      },
+      "scale": {
+        "type": "number",
+        "title": "Pixel Scale",
+        "minimum": 2.0,
+        "maximum": 6.0,
+        "default": 3.6
+      },
+      "bottomOffset": {
+        "type": "integer",
+        "title": "Bottom Offset (px)",
+        "minimum": 10,
+        "maximum": 400,
+        "default": 36
+      }
+    },
+    "required": []
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

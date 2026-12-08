@@ -1,0 +1,151 @@
+{
+	Tools = ordered() {
+		VFX_069_Static_Signal_Breakup = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "High-detail horizontal static slice.", },
+				MainInput1 = InstanceInput { SourceOp = "PipeIn", Source = "Input", },
+				InputRefract = InstanceInput { SourceOp = "AnimDisp", Source = "Scale", Name = "Distortion Strength", Default = 0.08, },
+				InputSeethe = InstanceInput { SourceOp = "NoiseMap", Source = "SeetheRate", Name = "Animation Speed", Default = 3.0, },
+				InputPrism = InstanceInput { SourceOp = "PrismNode", Source = "AberrationDistance", Name = "RGB Split / Prism", Default = 0.03, },
+				InputVignette = InstanceInput { SourceOp = "PrismNode", Source = "VignetteSize", Name = "Vignette Falloff", Default = 0.22, },
+				InputGlowThresh = InstanceInput { SourceOp = "GlowNode", Source = "Threshold", Name = "Glow / Flash Threshold", Default = 0.55, },
+				InputGlowSize = InstanceInput { SourceOp = "GlowNode", Source = "XGlowSize", Name = "Glow Spread", Default = 18.0, },
+				InputContrast = InstanceInput { SourceOp = "GradeNode", Source = "MasterRGBContrast", Name = "Contrast", Default = 1.08, },
+				InputSaturation = InstanceInput { SourceOp = "GradeNode", Source = "MasterRGBSaturation", Name = "Saturation", Default = 0.25, },
+				InputBlend = InstanceInput { SourceOp = "GradeNode", Source = "Blend", Name = "Effect Blend", Default = 1.0, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GradeNode",
+					Source = "Output",
+				},
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				PipeIn = PipeRouter {
+					NameSet = true,
+					ViewInfo = OperatorInfo { Pos = { -200, 16 }, },
+				},
+				AnimDisp = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Expo" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimDispLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 1, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.08, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimDispLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				NoiseMap = FastNoise {
+					NameSet = true,
+					Inputs = {
+						UseFrameFormatSettings = Input { Value = 1, },
+						Detail = Input { Value = 10.0, },
+						Contrast = Input { Value = 2.4, },
+						XScale = Input { Value = 1.2, },
+						YScale = Input { Value = 28.0, },
+						SeetheRate = Input { Value = 3.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -40, -90 }, },
+				},
+				DisplaceNode = Displace {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "PipeIn", Source = "Output", },
+						Foreground = Input { SourceOp = "NoiseMap", Source = "Output", },
+						RefractionStrength = Input { SourceOp = "AnimDisp", Source = "Value", },
+					},
+					ViewInfo = OperatorInfo { Pos = { -40, 16 }, },
+				},
+				PrismNode = ofx.com.blackmagicdesign.resolvefx.prismblur {
+					NameSet = true,
+					Inputs = {
+						Source = Input { SourceOp = "DisplaceNode", Source = "Output", },
+						BlurStrength = Input { Value = 0.14, },
+						AberrationDistance = Input { Value = 0.03, },
+						AberrationStrength = Input { Value = 0.65, },
+						VignetteSize = Input { Value = 0.22, },
+						VignetteSharpness = Input { Value = 4.5, },
+						resolvefxVersion = Input { Value = "2.3", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 200, 16 }, },
+				},
+				AnimGlow = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Quad" }, },
+						Lookup = Input {
+							SourceOp = "AnimGlowLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.75, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimGlowLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				GlowNode = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "PrismNode", Source = "Output", },
+						Threshold = Input { Value = 0.55, },
+						Gain = Input { SourceOp = "AnimGlow", Source = "Value", },
+						XGlowSize = Input { Value = 18.0, },
+						ColorScale = Input { Value = 1, },
+						RedScale = Input { Value = 1.0, },
+						GreenScale = Input { Value = 0.25, },
+						BlueScale = Input { Value = 0.2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 340, 16 }, },
+				},
+				GradeNode = ColorCorrector {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "GlowNode", Source = "Output", },
+						MasterRGBContrast = Input { Value = 1.08, },
+						MasterRGBGain = Input { Value = 1.05, },
+						MasterRGBSaturation = Input { Value = 0.25, },
+						MasterRedGain = Input { Value = 1.0, },
+						MasterGreenGain = Input { Value = 0.25, },
+						MasterBlueGain = Input { Value = 0.2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 480, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "VFX_069_Static_Signal_Breakup"
+}

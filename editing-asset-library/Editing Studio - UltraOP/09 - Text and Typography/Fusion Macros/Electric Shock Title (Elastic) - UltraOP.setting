@@ -1,0 +1,105 @@
+{
+	Tools = ordered() {
+		FT_023_Electric_Shock_Title_Elastic = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "High-contrast electric title with pop. (Elastic easing).", },
+				InputText = InstanceInput { SourceOp = "Title2D", Source = "StyledText", Name = "Text Content", },
+				InputFont = InstanceInput { SourceOp = "Title2D", Source = "Font", Name = "Font Family", },
+				InputStyle = InstanceInput { SourceOp = "Title2D", Source = "Style", Name = "Font Style", },
+				InputSize = InstanceInput { SourceOp = "Title2D", Source = "Size", Name = "Font Size", Default = 0.12, },
+				InputTracking = InstanceInput { SourceOp = "Title2D", Source = "CharacterSpacing", Name = "Letter Spacing", Default = 1.0, },
+				InputFillR = InstanceInput { SourceOp = "Title2D", Source = "Red1", Name = "Primary Color", ControlGroup = 1, Default = 0.2, },
+				InputFillG = InstanceInput { SourceOp = "Title2D", Source = "Green1", ControlGroup = 1, Default = 0.85, },
+				InputFillB = InstanceInput { SourceOp = "Title2D", Source = "Blue1", ControlGroup = 1, Default = 1.0, },
+				InputOutline = InstanceInput { SourceOp = "Title2D", Source = "Thickness2", Name = "Outline Thickness", Default = 0.018, },
+				InputCenter = InstanceInput { SourceOp = "TitleXf", Source = "Center", Name = "Position", },
+				InputScale = InstanceInput { SourceOp = "AnimTitlePop", Source = "Scale", Name = "Animation Pop", Default = 0.25, },
+				InputGlow = InstanceInput { SourceOp = "TitleGlow", Source = "Gain", Name = "Glow Intensity", Default = 0.8, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "TitleGlow", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				AnimTitlePop = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Elastic" }, },
+						EaseOut = Input { Value = FuID { "Cubic" }, },
+						Lookup = Input {
+							SourceOp = "AnimTitlePopLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.25, },
+						Offset = Input { Value = 0.75, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimTitlePopLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				Title2D = TextPlus {
+					NameSet = true,
+					Inputs = {
+						UseFrameFormatSettings = Input { Value = 1, },
+						StyledText = Input { Value = "SHOCKWAVE", },
+						Font = Input { Value = "Montserrat", },
+						Style = Input { Value = "ExtraBold", },
+						Size = Input { Value = 0.12, },
+						Type1 = Input { Value = 2, },
+						Red1 = Input { Value = 0.2, },
+						Green1 = Input { Value = 0.85, },
+						Blue1 = Input { Value = 1.0, },
+						ShadingGradient1 = Input {
+							Value = Gradient {
+								Colors = {
+									[0] = { 0.2, 0.85, 1.0, 1 },
+									[1] = { 1.0, 1.0, 1.0, 1 },
+								},
+							},
+						},
+						Enabled2 = Input { Value = 1, },
+						Thickness2 = Input { Value = 0.018, },
+						Red2 = Input { Value = 0.04, },
+						Green2 = Input { Value = 0.05, },
+						Blue2 = Input { Value = 0.08, },
+						Enabled3 = Input { Value = 1, },
+						Offset3 = Input { Value = { 0.004, -0.006 }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+				TitleXf = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "Title2D", Source = "Output", },
+						Size = Input { SourceOp = "AnimTitlePop", Source = "Value", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 140, 16 }, },
+				},
+				TitleGlow = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "TitleXf", Source = "Output", },
+						Threshold = Input { Value = 0.55, },
+						Gain = Input { Value = 0.8, },
+						XGlowSize = Input { Value = 12.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 280, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "FT_023_Electric_Shock_Title_Elastic"
+}

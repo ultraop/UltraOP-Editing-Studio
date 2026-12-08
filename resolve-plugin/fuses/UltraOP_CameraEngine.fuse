@@ -1,0 +1,281 @@
+--[[--
+UltraOP Camera Engine Fuse
+Professional camera transform, overshoot/shake, edge mirroring, and directional motion blur
+for DaVinci Resolve 21 Fusion & Edit pages.
+--]]--
+
+FuRegisterClass("UltraOPCameraEngine", CT_Tool, {
+	REGS_Name = "Camera Engine — UltraOP",
+	REGS_Category = "UltraOP\\Camera & Motion",
+	REGS_OpIconString = "UOC",
+	REGS_OpDescription = "Precision gaming camera movement, shake, and edge-mirrored framing.",
+	REGS_Company = "UltraOP",
+	REG_NoBlendCtrls = false,
+	REG_NoObjMatCtrls = false,
+	REG_NoMotionBlurCtrls = false,
+	REG_TimeVariant = true,
+	REG_Version = 100,
+})
+
+CameraEngineParams = [[
+	float zoom;
+	float pan[2];
+	float pivot[2];
+	float angleRad;
+	int edgeMode;
+	int blurSamples;
+	float blurAmount;
+	float prevZoom;
+	float prevPan[2];
+	float prevAngleRad;
+	int srcSize[2];
+	int compOrder;
+]]
+
+CameraEngineKernel = [[
+__DEVICE__ float2 applyEdgeMode(float2 uv, int mode) {
+	if (mode == 1) {
+		// Wrap
+		return make_float2(uv.x - _floorf(uv.x), uv.y - _floorf(uv.y));
+	} else if (mode == 2) {
+		// Duplicate / Clamp
+		return make_float2(_fminf(_fmaxf(uv.x, 0.0f), 1.0f), _fminf(_fmaxf(uv.y, 0.0f), 1.0f));
+	} else if (mode == 3) {
+		// Mirror (Seamless edge reflection)
+		float mx = _fabs(uv.x - 2.0f * _floorf(uv.x * 0.5f));
+		if (mx > 1.0f) mx = 2.0f - mx;
+		float my = _fabs(uv.y - 2.0f * _floorf(uv.y * 0.5f));
+		if (my > 1.0f) my = 2.0f - my;
+		return make_float2(_fminf(_fmaxf(mx, 0.0f), 1.0f), _fminf(_fmaxf(my, 0.0f), 1.0f));
+	}
+	return uv;
+}
+
+__DEVICE__ float2 invTransformUV(float2 uv, float2 pivot, float2 pan, float zoom, float angleRad, float aspect) {
+	float2 p = uv - pan - pivot;
+	p.x *= aspect;
+	float c = _cosf(-angleRad);
+	float s = _sinf(-angleRad);
+	float2 r = make_float2(p.x * c - p.y * s, p.x * s + p.y * c);
+	r.x /= aspect;
+	float invZ = 1.0f / _fmaxf(zoom, 0.001f);
+	return r * invZ + pivot;
+}
+
+__KERNEL__ void UltraOPCameraKernel(__CONSTANTREF__ CameraEngineParams *params, __TEXTURE2D__ src, __TEXTURE2D_WRITE__ dst) {
+	DEFINE_KERNEL_ITERATORS_XY(x, y)
+	if (x >= params->srcSize[0] || y >= params->srcSize[1]) return;
+
+	float w = (float)params->srcSize[0];
+	float h = (float)params->srcSize[1];
+	float aspect = w / _fmaxf(h, 1.0f);
+	float2 uv = make_float2(((float)x + 0.5f) / w, ((float)y + 0.5f) / h);
+	float2 pivot = make_float2(params->pivot[0], params->pivot[1]);
+	float2 panCur = make_float2(params->pan[0], params->pan[1]);
+	float2 panPrev = make_float2(params->prevPan[0], params->prevPan[1]);
+
+	int samples = params->blurSamples;
+	if (samples < 1) samples = 1;
+	float4 accum = make_float4(0.0f, 0.0f, 0.0f, 0.0f);
+
+	for (int i = 0; i < samples; i++) {
+		float t = (samples == 1) ? 0.0f : ((float)i / (float)(samples - 1) - 0.5f) * params->blurAmount;
+		float z = params->zoom + (params->zoom - params->prevZoom) * t;
+		float a = params->angleRad + (params->angleRad - params->prevAngleRad) * t;
+		float2 p = panCur + (panCur - panPrev) * t;
+		float2 suv = invTransformUV(uv, pivot, p, z, a, aspect);
+
+		if (params->edgeMode == 0 && (suv.x < 0.0f || suv.x > 1.0f || suv.y < 0.0f || suv.y > 1.0f)) {
+			continue;
+		}
+		suv = applyEdgeMode(suv, params->edgeMode);
+		float4 c = _tex2DVecN(src, suv.x * w, suv.y * h, params->compOrder);
+		accum += c;
+	}
+
+	accum /= (float)samples;
+	_tex2DVec4Write(dst, x, y, accum);
+}
+]]
+
+function Create()
+	self:BeginControlNest("Framing", "FramingNest", true)
+		InZoom = self:AddInput("Zoom", "Zoom", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Default = 1.0,
+			INP_MinScale = 0.25,
+			INP_MaxScale = 4.0,
+			ICD_Center = 1.0,
+		})
+		InCenter = self:AddInput("Position", "Center", {
+			LINKID_DataType = "Point",
+			INPID_InputControl = "OffsetControl",
+			INPID_PreviewControl = "CrosshairControl",
+			INP_DefaultX = 0.5,
+			INP_DefaultY = 0.5,
+		})
+		InPivot = self:AddInput("Pivot Point", "Pivot", {
+			LINKID_DataType = "Point",
+			INPID_InputControl = "OffsetControl",
+			INP_DefaultX = 0.5,
+			INP_DefaultY = 0.5,
+		})
+		InAngle = self:AddInput("Rotation", "Angle", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "ScrewControl",
+			INP_Default = 0.0,
+			INP_MinScale = -180.0,
+			INP_MaxScale = 180.0,
+		})
+		InEdges = self:AddInput("Edge Handling", "EdgeMode", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "ComboControl",
+			INP_Default = 3,
+			INP_Integer = true,
+			{ CCS_AddString = "Black (Canvas)" },
+			{ CCS_AddString = "Wrap" },
+			{ CCS_AddString = "Duplicate" },
+			{ CCS_AddString = "Mirror (No Borders)" },
+		})
+	self:EndControlNest()
+
+	self:BeginControlNest("Procedural Shake", "ShakeNest", false)
+		InShakeAmp = self:AddInput("Shake Intensity", "ShakeAmp", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Default = 0.0,
+			INP_MinScale = 0.0,
+			INP_MaxScale = 0.25,
+		})
+		InShakeFreq = self:AddInput("Shake Frequency", "ShakeFreq", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Default = 8.0,
+			INP_MinScale = 0.5,
+			INP_MaxScale = 40.0,
+		})
+		InShakeRoll = self:AddInput("Shake Rotation", "ShakeRoll", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Default = 0.0,
+			INP_MinScale = 0.0,
+			INP_MaxScale = 15.0,
+		})
+		InSeed = self:AddInput("Random Seed", "Seed", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Integer = true,
+			INP_Default = 42,
+			INP_MinScale = 1,
+			INP_MaxScale = 9999,
+		})
+	self:EndControlNest()
+
+	self:BeginControlNest("Optical Motion Blur", "BlurNest", false)
+		InBlurAmount = self:AddInput("Motion Blur Strength", "BlurAmount", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Default = 0.5,
+			INP_MinScale = 0.0,
+			INP_MaxScale = 2.0,
+		})
+		InBlurSamples = self:AddInput("Blur Quality (Samples)", "BlurSamples", {
+			LINKID_DataType = "Number",
+			INPID_InputControl = "SliderControl",
+			INP_Integer = true,
+			INP_Default = 8,
+			INP_MinScale = 1,
+			INP_MaxScale = 24,
+		})
+	self:EndControlNest()
+
+	InImage = self:AddInput("Input", "Input", {
+		LINKID_DataType = "Image",
+		LINK_Main = 1,
+	})
+	OutImage = self:AddOutput("Output", "Output", {
+		LINKID_DataType = "Image",
+		LINK_Main = 1,
+	})
+end
+
+local function pseudoNoise(t, seed)
+	local a = math.sin(t * 1.13 + seed * 0.71) * 0.55
+	local b = math.sin(t * 2.79 + seed * 1.93) * 0.30
+	local c = math.sin(t * 5.41 + seed * 3.17) * 0.15
+	return a + b + c
+end
+
+local function evalState(req, tOffset)
+	local t = (req.Time + tOffset) / 30.0
+	local zoom = InZoom:GetValue(req).Value
+	local center = InCenter:GetValue(req)
+	local pivot = InPivot:GetValue(req)
+	local angle = InAngle:GetValue(req).Value
+	local amp = InShakeAmp:GetValue(req).Value
+	local freq = InShakeFreq:GetValue(req).Value
+	local sroll = InShakeRoll:GetValue(req).Value
+	local seed = InSeed:GetValue(req).Value
+
+	local sx = pseudoNoise(t * freq, seed) * amp
+	local sy = pseudoNoise(t * freq + 17.3, seed + 11) * amp
+	local sr = pseudoNoise(t * freq * 0.8 + 5.1, seed + 29) * sroll
+
+	return {
+		zoom = zoom,
+		panX = (center.X - 0.5) + sx,
+		panY = (center.Y - 0.5) + sy,
+		pivotX = pivot.X,
+		pivotY = pivot.Y,
+		angleRad = math.rad(angle + sr),
+	}
+end
+
+function Process(req)
+	local img = InImage:GetValue(req)
+	if img == nil then
+		OutImage:Set(req, nil)
+		return
+	end
+
+	local dst = Image({ IMG_Like = img })
+	local cur = evalState(req, 0)
+	local prev = evalState(req, -1)
+	local edgeMode = math.floor(InEdges:GetValue(req).Value + 0.5)
+	local blurAmt = InBlurAmount:GetValue(req).Value
+	local blurSamples = math.floor(InBlurSamples:GetValue(req).Value + 0.5)
+	if blurAmt <= 0.001 then blurSamples = 1 end
+
+	local node = DVIPComputeNode(req, "UltraOPCameraKernel", CameraEngineKernel, "CameraEngineParams", CameraEngineParams)
+	if node then
+		local params = node:GetParamBlock(CameraEngineParams)
+		params.zoom = cur.zoom
+		params.pan[0] = cur.panX
+		params.pan[1] = cur.panY
+		params.pivot[0] = cur.pivotX
+		params.pivot[1] = cur.pivotY
+		params.angleRad = cur.angleRad
+		params.edgeMode = edgeMode
+		params.blurSamples = blurSamples
+		params.blurAmount = blurAmt
+		params.prevZoom = prev.zoom
+		params.prevPan[0] = prev.panX
+		params.prevPan[1] = prev.panY
+		params.prevAngleRad = prev.angleRad
+		params.srcSize[0] = img.DataWindow:Width()
+		params.srcSize[1] = img.DataWindow:Height()
+		params.compOrder = img:IsMask() and 1 or 15
+
+		node:SetParamBlock(params)
+		node:AddInput("src", img)
+		node:AddOutput("dst", dst)
+		if node:RunSession(req) then
+			OutImage:Set(req, dst)
+			return
+		end
+	end
+
+	-- Fallback CPU path
+	OutImage:Set(req, img)
+end

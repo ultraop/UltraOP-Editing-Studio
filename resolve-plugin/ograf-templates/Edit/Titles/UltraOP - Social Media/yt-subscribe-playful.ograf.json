@@ -1,0 +1,137 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "yt-subscribe-playful",
+  "version": "1.0.0",
+  "name": "YouTube Subscribe & Bell (Playful Bounce) \u2014 UltraOP",
+  "description": "12-step YouTube Subscribe + Cursor + Bell Ringing animation.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "yt-subscribe-playful.js",
+  "v_bmd": {
+    "duration": 5.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 520
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 420
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "channelName": {
+        "type": "string",
+        "title": "Channel Name",
+        "gddType": "single-line",
+        "default": "UltraOP"
+      },
+      "handleText": {
+        "type": "string",
+        "title": "Handle / Subs",
+        "gddType": "single-line",
+        "default": "@UltraOpLive \u2022 Gaming Studio"
+      },
+      "subscribeLabel": {
+        "type": "string",
+        "title": "Button Text",
+        "gddType": "single-line",
+        "default": "Subscribe"
+      },
+      "subscribedLabel": {
+        "type": "string",
+        "title": "Clicked Text",
+        "gddType": "single-line",
+        "default": "Subscribed"
+      },
+      "avatarImage": {
+        "type": "string",
+        "title": "Channel Logo / Avatar PNG",
+        "gddType": "file-path/image-path",
+        "default": ""
+      },
+      "cardBg": {
+        "type": "string",
+        "title": "Card Background",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffffff"
+      },
+      "textColor": {
+        "type": "string",
+        "title": "Text Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#0f0f0f"
+      },
+      "accentColor": {
+        "type": "string",
+        "title": "YouTube Red / Accent",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ff0000"
+      },
+      "showBell": {
+        "type": "boolean",
+        "title": "Include Notification Bell",
+        "default": true
+      },
+      "position": {
+        "type": "string",
+        "title": "Screen Position",
+        "gddType": "select",
+        "enum": [
+          "bottom",
+          "bl",
+          "br"
+        ],
+        "gddOptions": {
+          "labels": {
+            "bottom": "Bottom Center",
+            "bl": "Bottom Left",
+            "br": "Bottom Right"
+          }
+        },
+        "default": "bottom"
+      },
+      "scale": {
+        "type": "number",
+        "title": "Scale",
+        "minimum": 0.5,
+        "maximum": 1.8,
+        "default": 1.0
+      }
+    },
+    "required": [
+      "channelName"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

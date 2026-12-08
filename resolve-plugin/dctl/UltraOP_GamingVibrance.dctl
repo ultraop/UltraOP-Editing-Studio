@@ -1,0 +1,39 @@
+// Gaming Vibrance & Pop — UltraOP DCTL
+DEFINE_UI_PARAMS(vibrance, Vibrance, DCTLUI_SLIDER_FLOAT, 0.35, -1.0, 1.5, 0.01)
+DEFINE_UI_PARAMS(contrast, Contrast, DCTLUI_SLIDER_FLOAT, 1.08, 0.5, 2.0, 0.01)
+DEFINE_UI_PARAMS(shadowLift, Shadow Lift, DCTLUI_SLIDER_FLOAT, 0.04, -0.3, 0.5, 0.01)
+DEFINE_UI_PARAMS(highlightRoll, Highlight Roll-off, DCTLUI_SLIDER_FLOAT, 0.15, 0.0, 1.0, 0.01)
+
+__DEVICE__ float3 transform(int p_Width, int p_Height, int p_X, int p_Y, float p_R, float p_G, float p_B)
+{
+    float luma = 0.2126f * p_R + 0.7152f * p_G + 0.0722f * p_B;
+    float maxC = _fmaxf(p_R, _fmaxf(p_G, p_B));
+    float minC = _fminf(p_R, _fminf(p_G, p_B));
+    float sat = maxC - minC;
+
+    // Vibrance protects already-saturated tones & skin/warm hues
+    float vibAmt = vibrance * (1.0f - _fminf(sat, 1.0f));
+    float r = luma + (p_R - luma) * (1.0f + vibAmt);
+    float g = luma + (p_G - luma) * (1.0f + vibAmt);
+    float b = luma + (p_B - luma) * (1.0f + vibAmt);
+
+    // Shadow lift
+    float shadowMask = _powf(_fmaxf(1.0f - luma, 0.0f), 2.2f);
+    r += shadowLift * shadowMask;
+    g += shadowLift * shadowMask;
+    b += shadowLift * shadowMask;
+
+    // S-curve contrast around mid-gray
+    r = (r - 0.5f) * contrast + 0.5f;
+    g = (g - 0.5f) * contrast + 0.5f;
+    b = (b - 0.5f) * contrast + 0.5f;
+
+    // Smooth highlight compression
+    if (highlightRoll > 0.001f) {
+        r = r / (1.0f + highlightRoll * _fmaxf(r - 0.8f, 0.0f));
+        g = g / (1.0f + highlightRoll * _fmaxf(g - 0.8f, 0.0f));
+        b = b / (1.0f + highlightRoll * _fmaxf(b - 0.8f, 0.0f));
+    }
+
+    return make_float3(_fminf(_fmaxf(r, 0.0f), 1.0f), _fminf(_fmaxf(g, 0.0f), 1.0f), _fminf(_fmaxf(b, 0.0f), 1.0f));
+}

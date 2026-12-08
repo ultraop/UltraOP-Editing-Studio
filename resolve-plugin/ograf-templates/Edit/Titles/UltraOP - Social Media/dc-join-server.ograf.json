@@ -1,0 +1,140 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "dc-join-server",
+  "version": "1.0.0",
+  "name": "Discord Join Server Card \u2014 UltraOP",
+  "description": "Platform-authentic Discord animated graphic with replaceable avatar & cursor click.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "dc-join-server.js",
+  "v_bmd": {
+    "duration": 4.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 420
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 350
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "badge": {
+        "type": "string",
+        "title": "Platform / Status Tag",
+        "gddType": "single-line",
+        "default": "INVITE"
+      },
+      "title": {
+        "type": "string",
+        "title": "Display Name / Title",
+        "gddType": "single-line",
+        "default": "UltraOP Gaming Hub"
+      },
+      "subtitle": {
+        "type": "string",
+        "title": "Handle / Message",
+        "gddType": "single-line",
+        "default": "14,280 Members \u2022 1,420 Online"
+      },
+      "ctaBefore": {
+        "type": "string",
+        "title": "Button Initial",
+        "gddType": "single-line",
+        "default": "Join Server"
+      },
+      "ctaAfter": {
+        "type": "string",
+        "title": "Button Clicked",
+        "gddType": "single-line",
+        "default": "Joined \u2713"
+      },
+      "avatarImage": {
+        "type": "string",
+        "title": "Profile / Server Icon PNG",
+        "gddType": "file-path/image-path",
+        "default": ""
+      },
+      "cardBg": {
+        "type": "string",
+        "title": "Card Background",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#2b2d31"
+      },
+      "accentColor": {
+        "type": "string",
+        "title": "Platform Accent",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#23a55a"
+      },
+      "secondaryColor": {
+        "type": "string",
+        "title": "Secondary Accent",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#5865f2"
+      },
+      "position": {
+        "type": "string",
+        "title": "Position",
+        "gddType": "select",
+        "enum": [
+          "bl",
+          "bc",
+          "br",
+          "tr"
+        ],
+        "gddOptions": {
+          "labels": {
+            "bl": "Bottom Left",
+            "bc": "Bottom Center",
+            "br": "Bottom Right",
+            "tr": "Top Right"
+          }
+        },
+        "default": "bl"
+      },
+      "scale": {
+        "type": "number",
+        "title": "Scale",
+        "minimum": 0.5,
+        "maximum": 1.8,
+        "default": 1.0
+      }
+    },
+    "required": [
+      "title"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

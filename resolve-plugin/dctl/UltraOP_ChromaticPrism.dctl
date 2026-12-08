@@ -1,0 +1,24 @@
+// Radial Chromatic Prism & Vignette — UltraOP DCTL
+DEFINE_UI_PARAMS(aberration, Prism Strength, DCTLUI_SLIDER_FLOAT, 0.012, 0.0, 0.08, 0.001)
+DEFINE_UI_PARAMS(vignette, Vignette Strength, DCTLUI_SLIDER_FLOAT, 0.25, 0.0, 1.0, 0.01)
+
+__DEVICE__ float3 transform(int p_Width, int p_Height, int p_X, int p_Y, __TEXTURE__ p_TexR, __TEXTURE__ p_TexG, __TEXTURE__ p_TexB)
+{
+    float cx = (float)p_Width * 0.5f;
+    float cy = (float)p_Height * 0.5f;
+    float dx = ((float)p_X - cx) / _fmaxf(cx, 1.0f);
+    float dy = ((float)p_Y - cy) / _fmaxf(cy, 1.0f);
+    float r2 = dx * dx + dy * dy;
+
+    float shiftX = dx * r2 * aberration * (float)p_Width * 0.5f;
+    float shiftY = dy * r2 * aberration * (float)p_Height * 0.5f;
+
+    float r = _tex2D(p_TexR, (int)((float)p_X + shiftX), (int)((float)p_Y + shiftY));
+    float g = _tex2D(p_TexG, p_X, p_Y);
+    float b = _tex2D(p_TexB, (int)((float)p_X - shiftX), (int)((float)p_Y - shiftY));
+
+    float vig = 1.0f - vignette * 0.45f * r2;
+    vig = _fmaxf(vig, 0.0f);
+
+    return make_float3(r * vig, g * vig, b * vig);
+}

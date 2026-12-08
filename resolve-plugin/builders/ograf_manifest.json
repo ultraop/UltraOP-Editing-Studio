@@ -1,0 +1,1956 @@
+[
+  {
+    "id": "mc-advancement-toast",
+    "name": "Advancement Toast (Standard) \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Advancement & Achievements",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic 160x32 proportional Minecraft Advancement toast with pixel-crisp scaling.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-advancement-toast.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-advancement-toast.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-advancement-toast.png",
+    "tags": [
+      "minecraft",
+      "advancement & achievements",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-goal-toast",
+    "name": "Advancement Toast (Goal Reached) \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Advancement & Achievements",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic 160x32 proportional Minecraft Advancement toast with pixel-crisp scaling.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-goal-toast.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-goal-toast.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-goal-toast.png",
+    "tags": [
+      "minecraft",
+      "advancement & achievements",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-challenge-toast",
+    "name": "Advancement Toast (Challenge Complete) \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Advancement & Achievements",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic 160x32 proportional Minecraft Advancement toast with pixel-crisp scaling.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-challenge-toast.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-challenge-toast.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-challenge-toast.png",
+    "tags": [
+      "minecraft",
+      "advancement & achievements",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-achievement-legacy",
+    "name": "Achievement Get Popup (Classic) \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Advancement & Achievements",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic 160x32 proportional Minecraft Advancement toast with pixel-crisp scaling.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-achievement-legacy.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-achievement-legacy.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-achievement-legacy.png",
+    "tags": [
+      "minecraft",
+      "advancement & achievements",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-chat-message",
+    "name": "Minecraft Chat Message \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Chat & Server Events",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic Minecraft translucent chat & system notification line.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-chat-message.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-chat-message.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-chat-message.png",
+    "tags": [
+      "minecraft",
+      "chat & server events",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-player-join",
+    "name": "Player Join Notification \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Chat & Server Events",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic Minecraft translucent chat & system notification line.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-player-join.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-player-join.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-player-join.png",
+    "tags": [
+      "minecraft",
+      "chat & server events",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-player-leave",
+    "name": "Player Leave Notification \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Chat & Server Events",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic Minecraft translucent chat & system notification line.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-player-leave.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-player-leave.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-player-leave.png",
+    "tags": [
+      "minecraft",
+      "chat & server events",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-death-message",
+    "name": "Minecraft Death Message \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Chat & Server Events",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic Minecraft translucent chat & system notification line.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-death-message.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-death-message.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-death-message.png",
+    "tags": [
+      "minecraft",
+      "chat & server events",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-lifesteal-hearts",
+    "name": "Lifesteal Hearts HUD \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hearts & Lifesteal HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Pixel-accurate animated Minecraft hearts HUD with lifesteal & hardcore modes.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-lifesteal-hearts.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-lifesteal-hearts.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-lifesteal-hearts.png",
+    "tags": [
+      "minecraft",
+      "hearts & lifesteal hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-heart-loss-hit",
+    "name": "Heart Loss & Damage Shake \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hearts & Lifesteal HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Pixel-accurate animated Minecraft hearts HUD with lifesteal & hardcore modes.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-heart-loss-hit.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-heart-loss-hit.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-heart-loss-hit.png",
+    "tags": [
+      "minecraft",
+      "hearts & lifesteal hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-hardcore-hearts",
+    "name": "Hardcore Hearts HUD \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hearts & Lifesteal HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Pixel-accurate animated Minecraft hearts HUD with lifesteal & hardcore modes.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-hardcore-hearts.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-hardcore-hearts.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-hardcore-hearts.png",
+    "tags": [
+      "minecraft",
+      "hearts & lifesteal hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-golden-absorption",
+    "name": "Golden Apple Absorption Hearts \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hearts & Lifesteal HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Pixel-accurate animated Minecraft hearts HUD with lifesteal & hardcore modes.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-golden-absorption.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-golden-absorption.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-golden-absorption.png",
+    "tags": [
+      "minecraft",
+      "hearts & lifesteal hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-boss-bar",
+    "name": "Minecraft Boss Health Bar \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Boss Bar & Combat",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic segmented Minecraft Boss Health Bar with animated HP drain.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-boss-bar.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-boss-bar.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-boss-bar.png",
+    "tags": [
+      "minecraft",
+      "boss bar & combat",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-scoreboard",
+    "name": "Minecraft Server Scoreboard \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Scoreboard & HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic right-hand SMP server scoreboard with red line indices.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-scoreboard.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-scoreboard.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-scoreboard.png",
+    "tags": [
+      "minecraft",
+      "scoreboard & hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-coords-day",
+    "name": "Coordinates & Day Counter \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Scoreboard & HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Clean F3-inspired Minecraft coordinates, biome, and Day Counter HUD.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-coords-day.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-coords-day.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-coords-day.png",
+    "tags": [
+      "minecraft",
+      "scoreboard & hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-hotbar-selector",
+    "name": "Minecraft Hotbar Selector \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hotbar & Inventory",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "9-slot pixel-accurate hotbar with animated selector highlight & held-item tooltip.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-hotbar-selector.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-hotbar-selector.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-hotbar-selector.png",
+    "tags": [
+      "minecraft",
+      "hotbar & inventory",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-xp-levelup",
+    "name": "XP Counter & Level Up \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "XP & Levels",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft XP & Levels motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-xp-levelup.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-xp-levelup.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-xp-levelup.png",
+    "tags": [
+      "minecraft",
+      "xp & levels",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-item-showcase",
+    "name": "Minecraft Item Showcase \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Items & Loot",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft Items & Loot motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-item-showcase.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-item-showcase.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-item-showcase.png",
+    "tags": [
+      "minecraft",
+      "items & loot",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-smp-char-intro",
+    "name": "SMP Character Intro Card \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "SMP Storytelling",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft SMP Storytelling motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-smp-char-intro.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-smp-char-intro.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-smp-char-intro.png",
+    "tags": [
+      "minecraft",
+      "smp storytelling",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-quest-tracker",
+    "name": "Minecraft Quest Tracker \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Quest & Objectives",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft Quest & Objectives motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-quest-tracker.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-quest-tracker.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-quest-tracker.png",
+    "tags": [
+      "minecraft",
+      "quest & objectives",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-loot-reveal",
+    "name": "Chest Loot Reveal Banner \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Hotbar & Inventory",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft Hotbar & Inventory motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-loot-reveal.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-loot-reveal.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-loot-reveal.png",
+    "tags": [
+      "minecraft",
+      "hotbar & inventory",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-bedwars-elim",
+    "name": "Bedwars Team Eliminated \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Chat & Server Events",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft Chat & Server Events motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-bedwars-elim.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-bedwars-elim.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-bedwars-elim.png",
+    "tags": [
+      "minecraft",
+      "chat & server events",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-lifesteal-ban",
+    "name": "SMP Banish / Elimination Banner \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "SMP Storytelling",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft SMP Storytelling motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-lifesteal-ban.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-lifesteal-ban.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-lifesteal-ban.png",
+    "tags": [
+      "minecraft",
+      "smp storytelling",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "mc-day-chapter",
+    "name": "100 Days Chapter Banner \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "SMP Storytelling",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Minecraft SMP Storytelling motion graphic with pixel border & replaceable PNG.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-day-chapter.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Minecraft HUD/mc-day-chapter.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-day-chapter.png",
+    "tags": [
+      "minecraft",
+      "smp storytelling",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-obby-stage-counter",
+    "name": "Roblox Obby Stage Counter \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Obby HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Authentic top-center Roblox Obby stage counter pill with animated stage bump.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-obby-stage-counter.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-obby-stage-counter.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-obby-stage-counter.png",
+    "tags": [
+      "roblox",
+      "obby hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-checkpoint-reached",
+    "name": "Roblox Checkpoint Reached \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Obby HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Obby HUD animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-checkpoint-reached.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-checkpoint-reached.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-checkpoint-reached.png",
+    "tags": [
+      "roblox",
+      "obby hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-coin-popup",
+    "name": "Roblox Simulator Coin Popup \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Simulator Graphics",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Simulator Graphics animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-coin-popup.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-coin-popup.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-coin-popup.png",
+    "tags": [
+      "roblox",
+      "simulator graphics",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-gem-popup",
+    "name": "Roblox Gem & Diamonds Popup \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Simulator Graphics",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Simulator Graphics animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-gem-popup.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-gem-popup.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-gem-popup.png",
+    "tags": [
+      "roblox",
+      "simulator graphics",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-pet-common",
+    "name": "Roblox Pet Reveal (Rare) \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Pet Reveal",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Pet Reveal animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-common.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-common.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-pet-common.png",
+    "tags": [
+      "roblox",
+      "pet reveal",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-pet-legendary",
+    "name": "Roblox Pet Reveal (Legendary) \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Pet Reveal",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Pet Reveal animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-legendary.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-legendary.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-pet-legendary.png",
+    "tags": [
+      "roblox",
+      "pet reveal",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-pet-mythic",
+    "name": "Roblox Pet Reveal (Mythic Secret) \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Pet Reveal",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Pet Reveal animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-mythic.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-pet-mythic.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-pet-mythic.png",
+    "tags": [
+      "roblox",
+      "pet reveal",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-level-up",
+    "name": "Roblox Level Up Banner \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Progression HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Progression HUD animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-level-up.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-level-up.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-level-up.png",
+    "tags": [
+      "roblox",
+      "progression hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-quest-panel",
+    "name": "Roblox Quest Panel \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Quest Panels",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Quest Panels animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-quest-panel.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-quest-panel.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-quest-panel.png",
+    "tags": [
+      "roblox",
+      "quest panels",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-round-start",
+    "name": "Roblox Round Start Banner \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Round & Match",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Round & Match animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-start.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-start.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-round-start.png",
+    "tags": [
+      "roblox",
+      "round & match",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-round-winner",
+    "name": "Roblox Round Winner Showcase \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Round & Match",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Round & Match animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-winner.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-winner.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-round-winner.png",
+    "tags": [
+      "roblox",
+      "round & match",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-round-lost",
+    "name": "Roblox Round Lost Banner \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Round & Match",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Round & Match animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-lost.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-round-lost.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-round-lost.png",
+    "tags": [
+      "roblox",
+      "round & match",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-game-over",
+    "name": "Roblox Game Over Screen \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Round & Match",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Round & Match animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-game-over.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-game-over.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-game-over.png",
+    "tags": [
+      "roblox",
+      "round & match",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-escape-countdown",
+    "name": "Roblox Escape Countdown \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Horror & Escape",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Horror & Escape animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-escape-countdown.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-escape-countdown.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-escape-countdown.png",
+    "tags": [
+      "roblox",
+      "horror & escape",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-monster-warning",
+    "name": "Roblox Monster Warning Alert \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Horror & Escape",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Horror & Escape animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-monster-warning.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-monster-warning.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-monster-warning.png",
+    "tags": [
+      "roblox",
+      "horror & escape",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-horror-objective",
+    "name": "Roblox Horror Objective Toast \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Horror & Escape",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Horror & Escape animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-horror-objective.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-horror-objective.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-horror-objective.png",
+    "tags": [
+      "roblox",
+      "horror & escape",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-health-bar",
+    "name": "Roblox Health & Shield Bar \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Player HUD",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Player HUD animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-health-bar.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-health-bar.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-health-bar.png",
+    "tags": [
+      "roblox",
+      "player hud",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-inventory-slot",
+    "name": "Roblox Inventory Gear Popup \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Inventory & Gear",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Inventory & Gear animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-inventory-slot.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-inventory-slot.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-inventory-slot.png",
+    "tags": [
+      "roblox",
+      "inventory & gear",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-rebirth-popup",
+    "name": "Roblox Simulator Rebirth Alert \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Simulator Graphics",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Simulator Graphics animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-rebirth-popup.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-rebirth-popup.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-rebirth-popup.png",
+    "tags": [
+      "roblox",
+      "simulator graphics",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-tycoon-cash",
+    "name": "Roblox Tycoon Cash Counter \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Simulator Graphics",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Simulator Graphics animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-tycoon-cash.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-tycoon-cash.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-tycoon-cash.png",
+    "tags": [
+      "roblox",
+      "simulator graphics",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-vip-badge",
+    "name": "Roblox VIP / Gamepass Unlocked \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Reward Popups",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Reward Popups animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-vip-badge.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-vip-badge.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-vip-badge.png",
+    "tags": [
+      "roblox",
+      "reward popups",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "rb-trade-win",
+    "name": "Roblox Trade Accepted Toast \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Reward Popups",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Roblox Reward Popups animated UI popup with glossy badge & custom image slot.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-trade-win.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Roblox HUD/rb-trade-win.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-trade-win.png",
+    "tags": [
+      "roblox",
+      "reward popups",
+      "ograf",
+      "hud"
+    ]
+  },
+  {
+    "id": "yt-subscribe-modern",
+    "name": "YouTube Subscribe & Bell (Modern Pill) \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "12-step YouTube Subscribe + Cursor + Bell Ringing animation.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-modern.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-modern.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-subscribe-modern.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "yt-subscribe-neon",
+    "name": "YouTube Subscribe & Bell (Gaming Neon) \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "12-step YouTube Subscribe + Cursor + Bell Ringing animation.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-neon.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-neon.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-subscribe-neon.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "yt-subscribe-cinematic",
+    "name": "YouTube Subscribe & Bell (Cinematic Glass) \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "12-step YouTube Subscribe + Cursor + Bell Ringing animation.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-cinematic.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-cinematic.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-subscribe-cinematic.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "yt-subscribe-playful",
+    "name": "YouTube Subscribe & Bell (Playful Bounce) \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "12-step YouTube Subscribe + Cursor + Bell Ringing animation.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-playful.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-subscribe-playful.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-subscribe-playful.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "dc-message-notif",
+    "name": "Discord Message Notification \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Discord",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Discord animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/dc-message-notif.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/dc-message-notif.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/dc-message-notif.png",
+    "tags": [
+      "creator and social media",
+      "discord",
+      "ograf"
+    ]
+  },
+  {
+    "id": "dc-join-server",
+    "name": "Discord Join Server Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Discord",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Discord animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/dc-join-server.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/dc-join-server.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/dc-join-server.png",
+    "tags": [
+      "creator and social media",
+      "discord",
+      "ograf"
+    ]
+  },
+  {
+    "id": "ig-follow-card",
+    "name": "Instagram Follow Animation \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Instagram",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Instagram animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/ig-follow-card.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/ig-follow-card.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/ig-follow-card.png",
+    "tags": [
+      "creator and social media",
+      "instagram",
+      "ograf"
+    ]
+  },
+  {
+    "id": "ig-notification",
+    "name": "Instagram Notification Toast \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Instagram",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Instagram animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/ig-notification.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/ig-notification.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/ig-notification.png",
+    "tags": [
+      "creator and social media",
+      "instagram",
+      "ograf"
+    ]
+  },
+  {
+    "id": "kick-follow-live",
+    "name": "KICK Follow & Live Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "KICK",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic KICK animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/kick-follow-live.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/kick-follow-live.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/kick-follow-live.png",
+    "tags": [
+      "creator and social media",
+      "kick",
+      "ograf"
+    ]
+  },
+  {
+    "id": "twitch-sub-alert",
+    "name": "Twitch Follow & Sub Alert \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Twitch",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Twitch animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/twitch-sub-alert.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/twitch-sub-alert.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/twitch-sub-alert.png",
+    "tags": [
+      "creator and social media",
+      "twitch",
+      "ograf"
+    ]
+  },
+  {
+    "id": "tiktok-follow-card",
+    "name": "TikTok Follow & Creator Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "TikTok",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic TikTok animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/tiktok-follow-card.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/tiktok-follow-card.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/tiktok-follow-card.png",
+    "tags": [
+      "creator and social media",
+      "tiktok",
+      "ograf"
+    ]
+  },
+  {
+    "id": "x-follow-callout",
+    "name": "X / Twitter Follow & Post Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "X / Twitter",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic X / Twitter animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/x-follow-callout.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/x-follow-callout.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/x-follow-callout.png",
+    "tags": [
+      "creator and social media",
+      "x / twitter",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rooter-live-follow",
+    "name": "Rooter Stream Follow Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Rooter",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Rooter animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/rooter-live-follow.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/rooter-live-follow.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rooter-live-follow.png",
+    "tags": [
+      "creator and social media",
+      "rooter",
+      "ograf"
+    ]
+  },
+  {
+    "id": "fb-follow-page",
+    "name": "Facebook Page Follow Card \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Facebook",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Facebook animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/fb-follow-page.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/fb-follow-page.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/fb-follow-page.png",
+    "tags": [
+      "creator and social media",
+      "facebook",
+      "ograf"
+    ]
+  },
+  {
+    "id": "tg-channel-join",
+    "name": "Telegram Channel Join Toast \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Telegram",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Telegram animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/tg-channel-join.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/tg-channel-join.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/tg-channel-join.png",
+    "tags": [
+      "creator and social media",
+      "telegram",
+      "ograf"
+    ]
+  },
+  {
+    "id": "wa-community-alert",
+    "name": "WhatsApp Channel Alert \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "WhatsApp",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic WhatsApp animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/wa-community-alert.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/wa-community-alert.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/wa-community-alert.png",
+    "tags": [
+      "creator and social media",
+      "whatsapp",
+      "ograf"
+    ]
+  },
+  {
+    "id": "yt-like-comment-share",
+    "name": "YouTube Like + Comment + Share Bar \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic YouTube animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-like-comment-share.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-like-comment-share.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-like-comment-share.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "yt-member-alert",
+    "name": "YouTube Membership & Super Alert \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "YouTube",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic YouTube animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-member-alert.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/yt-member-alert.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/yt-member-alert.png",
+    "tags": [
+      "creator and social media",
+      "youtube",
+      "ograf"
+    ]
+  },
+  {
+    "id": "creator-code-bar",
+    "name": "Creator Code & Sponsor Callout \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Sponsor & Creator Code",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Sponsor & Creator Code animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/creator-code-bar.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/creator-code-bar.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/creator-code-bar.png",
+    "tags": [
+      "creator and social media",
+      "sponsor & creator code",
+      "ograf"
+    ]
+  },
+  {
+    "id": "social-lower-third",
+    "name": "Multi-Platform Social Handle Pill \u2014 UltraOP",
+    "category": "Creator and Social Media",
+    "subcategory": "Social Lower Third",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Platform-authentic Social Lower Third animated graphic with replaceable avatar & cursor click.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/social-lower-third.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Social Media/social-lower-third.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/social-lower-third.png",
+    "tags": [
+      "creator and social media",
+      "social lower third",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-diamond",
+    "name": "Minecraft Diamond Block Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-diamond.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-diamond.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-diamond.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-emerald",
+    "name": "Minecraft Emerald Block Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-emerald.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-emerald.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-emerald.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-gold",
+    "name": "Minecraft Gold Ingot Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-gold.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-gold.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-gold.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-netherite",
+    "name": "Minecraft Netherite Forged Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-netherite.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-netherite.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-netherite.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-obsidian",
+    "name": "Minecraft Obsidian Portal Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-obsidian.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-obsidian.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-obsidian.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-lava",
+    "name": "Minecraft Magma & Lava Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-lava.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-lava.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-lava.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-ice",
+    "name": "Minecraft Packed Ice Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-ice.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-ice.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-ice.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-tnt",
+    "name": "Minecraft TNT Explosive Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-tnt.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-tnt.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-tnt.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-grass",
+    "name": "Minecraft Grass & Dirt Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-grass.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-grass.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-grass.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-stone",
+    "name": "Minecraft Cobblestone Carved Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Block Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Block Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-stone.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-stone.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-stone.png",
+    "tags": [
+      "minecraft",
+      "minecraft block text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-enchant",
+    "name": "Minecraft Enchantment Rune Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft Enchantment Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft Enchantment Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-enchant.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-enchant.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-enchant.png",
+    "tags": [
+      "minecraft",
+      "minecraft enchantment text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "mc-txt-smp-story",
+    "name": "Minecraft SMP Story Chapter Title \u2014 UltraOP",
+    "category": "Minecraft",
+    "subcategory": "Minecraft SMP Story Titles",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Minecraft SMP Story Titles animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-smp-story.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/mc-txt-smp-story.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/mc-txt-smp-story.png",
+    "tags": [
+      "minecraft",
+      "minecraft smp story titles",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-obby",
+    "name": "Roblox Obby Bold Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-obby.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-obby.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-obby.png",
+    "tags": [
+      "roblox",
+      "roblox text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-candy",
+    "name": "Roblox Candy Glossy Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Candy Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Candy Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-candy.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-candy.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-candy.png",
+    "tags": [
+      "roblox",
+      "roblox candy text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-simulator",
+    "name": "Roblox Simulator Multiplier Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Simulator Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Simulator Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-simulator.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-simulator.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-simulator.png",
+    "tags": [
+      "roblox",
+      "roblox simulator text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-arcade",
+    "name": "Roblox Arcade Pop Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Arcade Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Arcade Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-arcade.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-arcade.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-arcade.png",
+    "tags": [
+      "roblox",
+      "roblox arcade text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-horror",
+    "name": "Roblox Monster Warning Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Horror Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Horror Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-horror.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-horror.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-horror.png",
+    "tags": [
+      "roblox",
+      "roblox horror text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "rb-txt-victory",
+    "name": "Roblox Victory Crown Title \u2014 UltraOP",
+    "category": "Roblox",
+    "subcategory": "Roblox Victory Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Roblox Victory Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-victory.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/rb-txt-victory.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/rb-txt-victory.png",
+    "tags": [
+      "roblox",
+      "roblox victory text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-letter-pop",
+    "name": "Letter-by-Letter Elastic Pop \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Kinetic Typography",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Kinetic Typography animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-letter-pop.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-letter-pop.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-letter-pop.png",
+    "tags": [
+      "text and typography",
+      "kinetic typography",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-typewriter",
+    "name": "Typewriter Terminal Reveal \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Typewriter",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Typewriter animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-typewriter.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-typewriter.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-typewriter.png",
+    "tags": [
+      "text and typography",
+      "typewriter",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-word-slam",
+    "name": "Word-by-Word Impact Slam \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Kinetic Typography",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Kinetic Typography animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-word-slam.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-word-slam.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-word-slam.png",
+    "tags": [
+      "text and typography",
+      "kinetic typography",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-glitch-reveal",
+    "name": "Cyber Glitch Text Reveal \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Glitch Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Glitch Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-glitch-reveal.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-glitch-reveal.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-glitch-reveal.png",
+    "tags": [
+      "text and typography",
+      "glitch text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-gradient-sweep",
+    "name": "Animated Gradient Hero Title \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Gradient Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Gradient Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-gradient-sweep.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-gradient-sweep.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-gradient-sweep.png",
+    "tags": [
+      "text and typography",
+      "gradient text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "gen-txt-glass-title",
+    "name": "Glassmorphic Gaming Title \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Glass Text",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Editable Glass Text animated typography template with gradient, outline, and per-glyph motion.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-glass-title.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Typography/gen-txt-glass-title.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/gen-txt-glass-title.png",
+    "tags": [
+      "text and typography",
+      "glass text",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-word-highlight",
+    "name": "Word-by-Word Highlight Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Word Highlight",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Word Highlight gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-word-highlight.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-word-highlight.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-word-highlight.png",
+    "tags": [
+      "text and typography",
+      "word highlight",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-karaoke-sweep",
+    "name": "Karaoke Color Sweep Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Karaoke",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Karaoke gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-karaoke-sweep.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-karaoke-sweep.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-karaoke-sweep.png",
+    "tags": [
+      "text and typography",
+      "karaoke",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-speaker-id",
+    "name": "Speaker ID Color-Coded Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Speaker ID",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Speaker ID gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-speaker-id.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-speaker-id.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-speaker-id.png",
+    "tags": [
+      "text and typography",
+      "speaker id",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-word-pop",
+    "name": "Individual Word Pop Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Word Pop",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Word Pop gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-word-pop.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-word-pop.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-word-pop.png",
+    "tags": [
+      "text and typography",
+      "word pop",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-comedy-bounce",
+    "name": "Comedy Reaction Caption \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Comedy Subtitle",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Comedy Subtitle gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-comedy-bounce.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-comedy-bounce.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-comedy-bounce.png",
+    "tags": [
+      "text and typography",
+      "comedy subtitle",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-horror-whisper",
+    "name": "Horror Glitch & Tremor Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Horror Subtitle",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Horror Subtitle gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-horror-whisper.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-horror-whisper.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-horror-whisper.png",
+    "tags": [
+      "text and typography",
+      "horror subtitle",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-cinematic-doc",
+    "name": "Cinematic Documentary Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Cinematic Subtitle",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Cinematic Subtitle gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-cinematic-doc.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-cinematic-doc.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-cinematic-doc.png",
+    "tags": [
+      "text and typography",
+      "cinematic subtitle",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-mc-pixel",
+    "name": "Minecraft Pixel Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Minecraft Subtitle",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Minecraft Subtitle gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-mc-pixel.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-mc-pixel.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-mc-pixel.png",
+    "tags": [
+      "text and typography",
+      "minecraft subtitle",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-roblox-arcade",
+    "name": "Roblox Arcade Gaming Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Roblox Subtitle",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Roblox Subtitle gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-roblox-arcade.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-roblox-arcade.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-roblox-arcade.png",
+    "tags": [
+      "text and typography",
+      "roblox subtitle",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-shorts-hook",
+    "name": "Large Shorts Hook Caption (9:16 Safe) \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Shorts Caption",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Shorts Caption gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-shorts-hook.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-shorts-hook.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-shorts-hook.png",
+    "tags": [
+      "text and typography",
+      "shorts caption",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-emphasis-box",
+    "name": "Pill Box Word Emphasis Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Emphasis",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Emphasis gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-emphasis-box.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-emphasis-box.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-emphasis-box.png",
+    "tags": [
+      "text and typography",
+      "emphasis",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-debate-p1",
+    "name": "Co-Op Player 1 Cyan Caption \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Color-Coded Dialogue",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Color-Coded Dialogue gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-debate-p1.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-debate-p1.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-debate-p1.png",
+    "tags": [
+      "text and typography",
+      "color-coded dialogue",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-debate-p2",
+    "name": "Co-Op Player 2 Coral Caption \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Color-Coded Dialogue",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Color-Coded Dialogue gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-debate-p2.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-debate-p2.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-debate-p2.png",
+    "tags": [
+      "text and typography",
+      "color-coded dialogue",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-panic-shout",
+    "name": "Loud Shout Shaking Caption \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Reaction Caption",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Reaction Caption gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-panic-shout.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-panic-shout.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-panic-shout.png",
+    "tags": [
+      "text and typography",
+      "reaction caption",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-narrator-type",
+    "name": "Storyteller Typewriter Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Narration",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Narration gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-narrator-type.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-narrator-type.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-narrator-type.png",
+    "tags": [
+      "text and typography",
+      "narration",
+      "ograf"
+    ]
+  },
+  {
+    "id": "sub-clean-minimal",
+    "name": "Clean YouTube Retention Subtitle \u2014 UltraOP",
+    "category": "Text and Typography",
+    "subcategory": "Minimal Gaming",
+    "kind": "ograf_template",
+    "editability": "native_ograf",
+    "compatibility": "free_and_studio",
+    "description": "Animated Minimal Gaming gaming subtitle preset with word-level timing speed control.",
+    "manifest_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-clean-minimal.ograf.json",
+    "js_path": "resolve-plugin/ograf-templates/Edit/Titles/UltraOP - Subtitles/sub-clean-minimal.js",
+    "browser_thumb": "editing-asset-library/Editing Studio - UltraOP/.thumbnails/ograf/sub-clean-minimal.png",
+    "tags": [
+      "text and typography",
+      "minimal gaming",
+      "ograf"
+    ]
+  }
+]

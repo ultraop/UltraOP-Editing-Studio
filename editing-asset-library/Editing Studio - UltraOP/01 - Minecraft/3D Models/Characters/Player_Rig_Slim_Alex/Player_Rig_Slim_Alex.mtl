@@ -1,0 +1,6 @@
+newmtl UltraOP_Mat
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+d 1.0
+map_Kd Player_Rig_Slim_Alex_skin.png

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.mojang_cache/
+*.part
+editing-asset-library/Editing Studio - UltraOP/14 - Installers/*.exe

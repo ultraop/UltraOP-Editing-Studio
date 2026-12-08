@@ -1,0 +1,30 @@
+// Luma-Preserving Crisp Unsharp Mask — UltraOP DCTL
+DEFINE_UI_PARAMS(amount, Sharpen Strength, DCTLUI_SLIDER_FLOAT, 0.65, 0.0, 2.5, 0.01)
+DEFINE_UI_PARAMS(radius, Edge Radius (px), DCTLUI_SLIDER_INT, 1, 1, 4, 1)
+
+__DEVICE__ float lumaAt(__TEXTURE__ tR, __TEXTURE__ tG, __TEXTURE__ tB, int x, int y)
+{
+    return 0.2126f * _tex2D(tR, x, y) + 0.7152f * _tex2D(tG, x, y) + 0.0722f * _tex2D(tB, x, y);
+}
+
+__DEVICE__ float3 transform(int p_Width, int p_Height, int p_X, int p_Y, __TEXTURE__ p_TexR, __TEXTURE__ p_TexG, __TEXTURE__ p_TexB)
+{
+    float r = _tex2D(p_TexR, p_X, p_Y);
+    float g = _tex2D(p_TexG, p_X, p_Y);
+    float b = _tex2D(p_TexB, p_X, p_Y);
+
+    float cLuma = 0.2126f * r + 0.7152f * g + 0.0722f * b;
+    float blurLuma = 0.25f * (
+        lumaAt(p_TexR, p_TexG, p_TexB, p_X - radius, p_Y) +
+        lumaAt(p_TexR, p_TexG, p_TexB, p_X + radius, p_Y) +
+        lumaAt(p_TexR, p_TexG, p_TexB, p_X, p_Y - radius) +
+        lumaAt(p_TexR, p_TexG, p_TexB, p_X, p_Y + radius)
+    );
+
+    float detail = (cLuma - blurLuma) * amount;
+    return make_float3(
+        _fminf(_fmaxf(r + detail, 0.0f), 1.0f),
+        _fminf(_fmaxf(g + detail, 0.0f), 1.0f),
+        _fminf(_fmaxf(b + detail, 0.0f), 1.0f)
+    );
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-advancement-toast",
+  "version": "1.0.0",
+  "name": "Advancement Toast (Standard) \u2014 UltraOP",
+  "description": "Authentic 160x32 proportional Minecraft Advancement toast with pixel-crisp scaling.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-advancement-toast.js",
+  "v_bmd": {
+    "duration": 5.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 450
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 400
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "heading": {
+        "type": "string",
+        "title": "Header Text",
+        "gddType": "single-line",
+        "default": "Advancement Made!"
+      },
+      "subtext": {
+        "type": "string",
+        "title": "Advancement Title",
+        "gddType": "single-line",
+        "default": "Diamonds!"
+      },
+      "tier": {
+        "type": "string",
+        "title": "Toast Type",
+        "gddType": "select",
+        "enum": [
+          "task",
+          "goal",
+          "challenge"
+        ],
+        "gddOptions": {
+          "labels": {
+            "task": "Advancement (Yellow)",
+            "goal": "Goal (Yellow)",
+            "challenge": "Challenge (Magenta)"
+          }
+        },
+        "default": "task"
+      },
+      "iconPreset": {
+        "type": "string",
+        "title": "Built-in Pixel Icon",
+        "gddType": "select",
+        "enum": [
+          "diamond",
+          "sword",
+          "emerald",
+          "gold",
+          "creeper",
+          "totem",
+          "nether_star"
+        ],
+        "gddOptions": {
+          "labels": {
+            "diamond": "Diamond",
+            "sword": "Diamond Sword",
+            "emerald": "Emerald",
+            "gold": "Gold Ingot",
+            "creeper": "Creeper",
+            "totem": "Totem of Undying",
+            "nether_star": "Nether Star"
+          }
+        },
+        "default": "diamond"
+      },
+      "customIcon": {
+        "type": "string",
+        "title": "Custom Icon PNG (Optional)",
+        "gddType": "file-path/image-path",
+        "default": ""
+      },
+      "corner": {
+        "type": "string",
+        "title": "Screen Corner",
+        "gddType": "select",
+        "enum": [
+          "tr",
+          "tl",
+          "br",
+          "bl"
+        ],
+        "gddOptions": {
+          "labels": {
+            "tr": "Top Right",
+            "tl": "Top Left",
+            "br": "Bottom Right",
+            "bl": "Bottom Left"
+          }
+        },
+        "default": "tr"
+      },
+      "scale": {
+        "type": "number",
+        "title": "Pixel Scale",
+        "minimum": 1.5,
+        "maximum": 6.0,
+        "default": 3.5
+      },
+      "headerColor": {
+        "type": "string",
+        "title": "Custom Header Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffff55"
+      },
+      "subColor": {
+        "type": "string",
+        "title": "Subtitle Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffffff"
+      },
+      "boxBgColor": {
+        "type": "string",
+        "title": "Panel Background",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#212121"
+      },
+      "offsetX": {
+        "type": "integer",
+        "title": "Offset X (px)",
+        "minimum": 0,
+        "maximum": 400,
+        "default": 36
+      },
+      "offsetY": {
+        "type": "integer",
+        "title": "Offset Y (px)",
+        "minimum": 0,
+        "maximum": 400,
+        "default": 36
+      }
+    },
+    "required": [
+      "heading",
+      "subtext"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

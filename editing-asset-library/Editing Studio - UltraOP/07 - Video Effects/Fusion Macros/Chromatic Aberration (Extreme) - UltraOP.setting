@@ -1,0 +1,100 @@
+{
+	Tools = ordered() {
+		VFX_015_Chromatic_Aberration_Extreme = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Extreme music-video prism split.", },
+				MainInput1 = InstanceInput { SourceOp = "PipeIn", Source = "Input", },
+				InputPrism = InstanceInput { SourceOp = "PrismNode", Source = "AberrationDistance", Name = "RGB Split / Prism", Default = 0.11, },
+				InputVignette = InstanceInput { SourceOp = "PrismNode", Source = "VignetteSize", Name = "Vignette Falloff", Default = 0.22, },
+				InputGlowThresh = InstanceInput { SourceOp = "GlowNode", Source = "Threshold", Name = "Glow / Flash Threshold", Default = 0.55, },
+				InputGlowSize = InstanceInput { SourceOp = "GlowNode", Source = "XGlowSize", Name = "Glow Spread", Default = 18.0, },
+				InputContrast = InstanceInput { SourceOp = "GradeNode", Source = "MasterRGBContrast", Name = "Contrast", Default = 1.08, },
+				InputSaturation = InstanceInput { SourceOp = "GradeNode", Source = "MasterRGBSaturation", Name = "Saturation", Default = 1.15, },
+				InputBlend = InstanceInput { SourceOp = "GradeNode", Source = "Blend", Name = "Effect Blend", Default = 1.0, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GradeNode",
+					Source = "Output",
+				},
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				PipeIn = PipeRouter {
+					NameSet = true,
+					ViewInfo = OperatorInfo { Pos = { -200, 16 }, },
+				},
+				PrismNode = ofx.com.blackmagicdesign.resolvefx.prismblur {
+					NameSet = true,
+					Inputs = {
+						Source = Input { SourceOp = "PipeIn", Source = "Output", },
+						BlurStrength = Input { Value = 0.18, },
+						AberrationDistance = Input { Value = 0.11, },
+						AberrationStrength = Input { Value = 1.0, },
+						VignetteSize = Input { Value = 0.22, },
+						VignetteSharpness = Input { Value = 4.5, },
+						resolvefxVersion = Input { Value = "2.3", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 200, 16 }, },
+				},
+				AnimGlow = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Duration" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quad" }, },
+						EaseOut = Input { Value = FuID { "Quad" }, },
+						Lookup = Input {
+							SourceOp = "AnimGlowLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.75, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimGlowLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				GlowNode = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "PrismNode", Source = "Output", },
+						Threshold = Input { Value = 0.55, },
+						Gain = Input { SourceOp = "AnimGlow", Source = "Value", },
+						XGlowSize = Input { Value = 18.0, },
+						ColorScale = Input { Value = 1, },
+						RedScale = Input { Value = 1.0, },
+						GreenScale = Input { Value = 0.25, },
+						BlueScale = Input { Value = 0.2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 340, 16 }, },
+				},
+				GradeNode = ColorCorrector {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "GlowNode", Source = "Output", },
+						MasterRGBContrast = Input { Value = 1.08, },
+						MasterRGBGain = Input { Value = 1.05, },
+						MasterRGBSaturation = Input { Value = 1.15, },
+						MasterRedGain = Input { Value = 1.0, },
+						MasterGreenGain = Input { Value = 0.25, },
+						MasterBlueGain = Input { Value = 0.2, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 480, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "VFX_015_Chromatic_Aberration_Extreme"
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "sub-debate-p1",
+  "version": "1.0.0",
+  "name": "Co-Op Player 1 Cyan Caption \u2014 UltraOP",
+  "description": "Animated Color-Coded Dialogue gaming subtitle preset with word-level timing speed control.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "sub-debate-p1.js",
+  "v_bmd": {
+    "duration": 3.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 160
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 200
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "captionText": {
+        "type": "string",
+        "title": "Caption Line",
+        "gddType": "multi-line",
+        "default": "PLAYER 1: Watch the flank!"
+      },
+      "highlightColor": {
+        "type": "string",
+        "title": "Active Word Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#22d3ee"
+      },
+      "baseColor": {
+        "type": "string",
+        "title": "Base Text Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#e0f2fe"
+      },
+      "bgColor": {
+        "type": "string",
+        "title": "Backdrop Color",
+        "gddType": "color-rrggbbaa",
+        "pattern": "^#[0-9a-f]{8}$",
+        "default": "#083344cc"
+      },
+      "fontSize": {
+        "type": "integer",
+        "title": "Font Size (px)",
+        "minimum": 24,
+        "maximum": 110,
+        "default": 52
+      },
+      "wordsPerSec": {
+        "type": "number",
+        "title": "Speech Speed (Words/s)",
+        "minimum": 0.8,
+        "maximum": 8.0,
+        "default": 3.2
+      },
+      "posY": {
+        "type": "integer",
+        "title": "Bottom Offset (px)",
+        "minimum": 20,
+        "maximum": 900,
+        "default": 115
+      },
+      "maxWidthPx": {
+        "type": "integer",
+        "title": "Wrap Width (px)",
+        "minimum": 400,
+        "maximum": 1800,
+        "default": 1280
+      }
+    },
+    "required": [
+      "captionText"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

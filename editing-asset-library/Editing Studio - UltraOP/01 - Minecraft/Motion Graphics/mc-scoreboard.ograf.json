@@ -1,0 +1,113 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "mc-scoreboard",
+  "version": "1.0.0",
+  "name": "Minecraft Server Scoreboard \u2014 UltraOP",
+  "description": "Authentic right-hand SMP server scoreboard with red line indices.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "mc-scoreboard.js",
+  "v_bmd": {
+    "duration": 6.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 350
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 350
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "serverTitle": {
+        "type": "string",
+        "title": "Scoreboard Title",
+        "gddType": "single-line",
+        "default": "ULTRAOP SMP"
+      },
+      "line1": {
+        "type": "string",
+        "title": "Row 1",
+        "gddType": "single-line",
+        "default": "Day: 14"
+      },
+      "line2": {
+        "type": "string",
+        "title": "Row 2",
+        "gddType": "single-line",
+        "default": "Kills: 8"
+      },
+      "line3": {
+        "type": "string",
+        "title": "Row 3",
+        "gddType": "single-line",
+        "default": "Hearts: 12"
+      },
+      "line4": {
+        "type": "string",
+        "title": "Row 4",
+        "gddType": "single-line",
+        "default": "Rank: Champion"
+      },
+      "footer": {
+        "type": "string",
+        "title": "Footer IP",
+        "gddType": "single-line",
+        "default": "play.ultraop.gg"
+      },
+      "titleColor": {
+        "type": "string",
+        "title": "Title Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ffff55"
+      },
+      "scoreColor": {
+        "type": "string",
+        "title": "Line Number Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#ff5555"
+      },
+      "bgColor": {
+        "type": "string",
+        "title": "Panel Background",
+        "gddType": "color-rrggbbaa",
+        "pattern": "^#[0-9a-f]{8}$",
+        "default": "#00000099"
+      }
+    },
+    "required": [
+      "serverTitle"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+	Tools = ordered() {
+		TR_076_Object_Pop_Through_Cut = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Snappy subject-scale cut.", },
+				MainInput1 = InstanceInput { SourceOp = "Dissolve1", Source = "Background", },
+				MainInput2 = InstanceInput { SourceOp = "Dissolve1", Source = "Foreground", },
+				InputZoom = InstanceInput { SourceOp = "AnimTransZoom", Source = "Scale", Name = "Zoom / Push Intensity", Default = 1.1, },
+				InputAngle = InstanceInput { SourceOp = "AnimTransRot", Source = "Scale", Name = "Rotation / Spin Angle", Default = 0.0, },
+				InputEaseIn = InstanceInput { SourceOp = "AnimMix", Source = "EaseIn", Name = "Transition Ease In", },
+				InputEaseOut = InstanceInput { SourceOp = "AnimMix", Source = "EaseOut", Name = "Transition Ease Out", },
+				InputMotionBlur = InstanceInput { SourceOp = "TransXf", Source = "MotionBlur", Name = "Motion Blur", Default = 1, },
+				InputShutter = InstanceInput { SourceOp = "TransXf", Source = "ShutterAngle", Name = "Shutter Angle", Default = 210, },
+				InputPrism = InstanceInput { SourceOp = "AnimPrism", Source = "Scale", Name = "RGB / Optical Edge", Default = 0.03, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "TransPrism",
+					Source = "Output",
+				},
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				AnimMix = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Transition" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Back" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimMixLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 0, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 1.0, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimMixLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				AnimTransZoom = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Transition" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Back" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimTransZoomLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 1, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 1.1, },
+						Offset = Input { Value = 1.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimTransZoomLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				AnimTransRot = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Transition" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Back" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimTransRotLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 1, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.0, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimTransRotLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				AnimTransPan = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Transition" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Back" }, },
+						EaseOut = Input { Value = FuID { "Expo" }, },
+						Lookup = Input {
+							SourceOp = "AnimTransPanLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 1, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 1.0, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimTransPanLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				Dissolve1 = Dissolve {
+					NameSet = true,
+					Transitions = { [0] = "DFTDissolve" },
+					Inputs = {
+						Operation = Input { Value = FuID { "DFTDissolve" }, },
+						Mix = Input { SourceOp = "AnimMix", Source = "Value", },
+
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+				TransXf = Transform {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "Dissolve1", Source = "Output", },
+						Size = Input { SourceOp = "AnimTransZoom", Source = "Value", },
+						Angle = Input { SourceOp = "AnimTransRot", Source = "Value", },
+
+						Edges = Input { Value = 3, },
+						MotionBlur = Input { Value = 1, },
+						Quality = Input { Value = 4, },
+						ShutterAngle = Input { Value = 210, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 160, 16 }, },
+				},
+				AnimPrism = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Source = Input { Value = FuID { "Transition" }, },
+						Curve = Input { Value = FuID { "Easing" }, },
+						EaseIn = Input { Value = FuID { "Quart" }, },
+						EaseOut = Input { Value = FuID { "Quart" }, },
+						Lookup = Input {
+							SourceOp = "AnimPrismLookup",
+							Source = "Value",
+						},
+						Mirror = Input { Value = 1, },
+						Invert = Input { Value = 0, },
+						Scale = Input { Value = 0.03, },
+						Offset = Input { Value = 0.0, },
+						TimeScale = Input { Value = 1.0, },
+						TimeOffset = Input { Value = 0.0, },
+					},
+				},
+				AnimPrismLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0.0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+							[1] = { 1.0, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+						}
+					},
+					SplineColor = { Red = 255, Green = 255, Blue = 255 },
+				},
+				TransPrism = ofx.com.blackmagicdesign.resolvefx.prismblur {
+					NameSet = true,
+					Inputs = {
+						Source = Input { SourceOp = "TransXf", Source = "Output", },
+						BlurStrength = Input { Value = 0.2, },
+						AberrationDistance = Input { SourceOp = "AnimPrism", Source = "Value", },
+						AberrationStrength = Input { Value = 0.65, },
+						resolvefxVersion = Input { Value = "2.3", },
+					},
+					ViewInfo = OperatorInfo { Pos = { 300, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "TR_076_Object_Pop_Through_Cut"
+}

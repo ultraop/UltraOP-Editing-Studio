@@ -1,0 +1,102 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "rb-obby-stage-counter",
+  "version": "1.0.0",
+  "name": "Roblox Obby Stage Counter \u2014 UltraOP",
+  "description": "Authentic top-center Roblox Obby stage counter pill with animated stage bump.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "rb-obby-stage-counter.js",
+  "v_bmd": {
+    "duration": 4.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 350
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 300
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "stageStart": {
+        "type": "integer",
+        "title": "Start Stage",
+        "minimum": 1,
+        "maximum": 9999,
+        "default": 41
+      },
+      "stageEnd": {
+        "type": "integer",
+        "title": "New Stage",
+        "minimum": 1,
+        "maximum": 9999,
+        "default": 42
+      },
+      "totalStages": {
+        "type": "integer",
+        "title": "Total Stages",
+        "minimum": 1,
+        "maximum": 9999,
+        "default": 100
+      },
+      "labelPrefix": {
+        "type": "string",
+        "title": "Label",
+        "gddType": "single-line",
+        "default": "STAGE"
+      },
+      "primaryColor": {
+        "type": "string",
+        "title": "Accent Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#22c55e"
+      },
+      "bgColor": {
+        "type": "string",
+        "title": "Pill Background",
+        "gddType": "color-rrggbbaa",
+        "pattern": "^#[0-9a-f]{8}$",
+        "default": "#111827e6"
+      },
+      "topOffset": {
+        "type": "integer",
+        "title": "Top Offset (px)",
+        "minimum": 10,
+        "maximum": 400,
+        "default": 32
+      }
+    },
+    "required": []
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

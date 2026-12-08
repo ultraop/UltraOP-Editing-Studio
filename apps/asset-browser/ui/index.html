@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UltraOP Editing Studio — Asset & Preset Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="studio-shell">
+    <!-- Left Sidebar: 12 Workspaces -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">U</div>
+        <div>
+          <div class="brand-title">UltraOP Studio</div>
+          <div class="brand-sub" id="resolveBadge">Offline Asset Mode</div>
+        </div>
+      </div>
+      <nav class="ws-nav" id="wsNav"></nav>
+      <div class="sidebar-footer">
+        <button class="tool-btn" id="openTextStudioBtn">Text &amp; 3D Studio</button>
+        <button class="tool-btn secondary" id="openSkinSwapBtn">MC Skin Replacer</button>
+      </div>
+    </aside>
+
+    <!-- Main Center Area -->
+    <main class="main-col">
+      <header class="topbar">
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Search 900+ presets, Diamond Sword, Whoosh, Push In, YouTube..." />
+          <span class="kbd">Ctrl+K</span>
+        </div>
+        <div class="topbar-actions">
+          <label class="toggle-chip"><input type="checkbox" id="topPicksOnly" /> Top Picks</label>
+          <select id="kindFilter" class="select-ctrl">
+            <option value="all">All Types</option>
+            <option value="ograf_template">OGraf Motion Graphics</option>
+            <option value="fusion_macro">Fusion Macros (.setting)</option>
+            <option value="audio_wav">48 kHz Sound Effects</option>
+            <option value="png_sprite">Minecraft Pixel PNG</option>
+            <option value="png_graphic">PNG &amp; Vectors</option>
+            <option value="3d_rig">3D Rigs &amp; Models</option>
+          </select>
+        </div>
+      </header>
+
+      <div class="subbar">
+        <div class="ws-header">
+          <h1 id="wsTitle">Minecraft</h1>
+          <span class="count-pill" id="resultCount">0 items</span>
+        </div>
+        <div class="sub-pills" id="subPills"></div>
+      </div>
+
+      <!-- Shared Gaming Tools banner shown inside Minecraft & Roblox workspaces -->
+      <div class="shared-banner hidden" id="sharedBanner">
+        <span>Need camera shakes, transitions, or color grades for this game?</span>
+        <div class="shared-links">
+          <button data-jump="Camera and Motion">Camera &amp; Motion</button>
+          <button data-jump="General Gaming">VFX &amp; Transitions</button>
+          <button data-jump="Video Quality">Video Quality</button>
+          <button data-jump="Sound Effects">Sound Effects</button>
+        </div>
+      </div>
+
+      <section class="content-area" id="contentArea">
+        <div class="asset-grid" id="assetGrid"></div>
+        <div class="pagination-bar" id="paginationBar"></div>
+      </section>
+    </main>
+
+    <!-- Right Inspector & Live Preview Panel -->
+    <aside class="inspector" id="inspector">
+      <div class="insp-empty" id="inspEmpty">
+        <div class="empty-icon">◈</div>
+        <h3>Select a Preset or Asset</h3>
+        <p>Preview live OGraf animations, play 48 kHz WAV audio, inspect 3D models, reveal files in Explorer, or import directly into DaVinci Resolve.</p>
+      </div>
+
+      <div class="insp-body hidden" id="inspBody">
+        <div class="preview-stage" id="previewStage">
+          <img id="previewImg" class="hidden" alt="" />
+          <div id="ografStage" class="ograf-stage hidden"></div>
+          <canvas id="objCanvas" class="obj-canvas hidden" width="360" height="202"></canvas>
+          <div id="audioCard" class="audio-preview hidden">
+            <div class="audio-wave-badge">48 kHz STEREO WAV</div>
+            <audio id="audioPlayer" controls preload="metadata"></audio>
+          </div>
+        </div>
+        <div id="ografControls" class="ograf-scrub hidden">
+          <button id="ografPlayBtn" class="mini-btn">Play</button>
+          <input id="ografScrub" type="range" min="0" max="5000" value="1200" />
+          <span id="ografTimeLbl">1.20s</span>
+        </div>
+
+        <div class="insp-meta">
+          <div class="insp-badges" id="inspBadges"></div>
+          <h2 id="inspTitle"></h2>
+          <p class="insp-desc" id="inspDesc"></p>
+          <dl class="meta-table" id="metaTable"></dl>
+        </div>
+
+        <div class="insp-actions">
+          <button class="act-btn primary hidden" id="btnResolveImport">Import to Resolve Media Pool</button>
+          <button class="act-btn accent hidden" id="btnResolveTimeline">Add to Current Timeline</button>
+          <button class="act-btn" id="btnOpenFolder">Open Folder (Explorer)</button>
+          <button class="act-btn" id="btnCopyPath">Copy File Path</button>
+          <button class="act-btn" id="btnFavToggle">☆ Add to Favorites</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Text & 3D Studio Modal -->
+  <div class="modal-backdrop hidden" id="textStudioModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>UltraOP Text &amp; 3D Typography Studio</h3>
+        <button class="close-btn" data-close="textStudioModal">✕</button>
+      </div>
+      <div class="modal-body form-grid">
+        <label>Title Text <input id="tsText" type="text" value="DIAMOND SMP" /></label>
+        <label>Typography Style
+          <select id="tsStyle">
+            <option value="minecraft_diamond">Minecraft Diamond Block</option>
+            <option value="minecraft_emerald">Minecraft Emerald Block</option>
+            <option value="minecraft_gold">Minecraft Gold Ingot</option>
+            <option value="minecraft_netherite">Minecraft Netherite</option>
+            <option value="minecraft_lava">Minecraft Magma / Lava</option>
+            <option value="roblox_candy">Roblox Candy Glossy</option>
+            <option value="roblox_simulator">Roblox Simulator Pop</option>
+            <option value="neon_cyber">Neon Cyber</option>
+            <option value="metallic_chrome">Metallic Chrome</option>
+            <option value="horror_terror">Horror Terror</option>
+          </select>
+        </label>
+        <label>Export Format (Explicit Non-Editable Render)
+          <select id="tsFormat">
+            <option value="png">Transparent PNG (1920x540)</option>
+            <option value="sequence">Animated Transparent PNG Sequence</option>
+            <option value="webm_alpha">Transparent WebM Video (VP9 Alpha)</option>
+          </select>
+        </label>
+        <div class="modal-status" id="tsStatus"></div>
+        <button class="act-btn primary" id="tsExportBtn">Render &amp; Export Asset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minecraft Skin Replacer Modal -->
+  <div class="modal-backdrop hidden" id="skinModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Minecraft Custom Skin → 3D Animated Rig</h3>
+        <button class="close-btn" data-close="skinModal">✕</button>
+      </div>
+      <div class="modal-body form-grid">
+        <label>Rig Name <input id="skinRigName" type="text" value="My_SMP_Character" /></label>
+        <label>Model Arm Type
+          <select id="skinSlim">
+            <option value="false">Classic (4px Steve Arms)</option>
+            <option value="true">Slim (3px Alex Arms)</option>
+          </select>
+        </label>
+        <label>Select 64×64 Minecraft Skin PNG <input id="skinFile" type="file" accept="image/png" /></label>
+        <div class="modal-status" id="skinStatus"></div>
+        <button class="act-btn primary" id="skinBuildBtn">Generate .GLB + .OBJ + .BBMODEL Rig</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

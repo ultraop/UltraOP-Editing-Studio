@@ -1,0 +1,117 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "rb-txt-victory",
+  "version": "1.0.0",
+  "name": "Roblox Victory Crown Title \u2014 UltraOP",
+  "description": "Editable Roblox Victory Text animated typography template with gradient, outline, and per-glyph motion.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "rb-txt-victory.js",
+  "v_bmd": {
+    "duration": 4.0
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 500
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 350
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "text": {
+        "type": "string",
+        "title": "Text Content",
+        "gddType": "single-line",
+        "default": "VICTORY!"
+      },
+      "subtext": {
+        "type": "string",
+        "title": "Optional Sub-line",
+        "gddType": "single-line",
+        "default": ""
+      },
+      "colorTop": {
+        "type": "string",
+        "title": "Top / Primary Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#facc15"
+      },
+      "colorBottom": {
+        "type": "string",
+        "title": "Bottom / Gradient Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#22c55e"
+      },
+      "outlineColor": {
+        "type": "string",
+        "title": "Outline / Shadow Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#14532d"
+      },
+      "fontSize": {
+        "type": "integer",
+        "title": "Font Size (px)",
+        "minimum": 32,
+        "maximum": 220,
+        "default": 92
+      },
+      "letterSpacing": {
+        "type": "integer",
+        "title": "Letter Spacing (px)",
+        "minimum": -4,
+        "maximum": 32,
+        "default": 3
+      },
+      "animSpeed": {
+        "type": "number",
+        "title": "Animation Speed",
+        "minimum": 0.3,
+        "maximum": 3.0,
+        "default": 1.0
+      },
+      "posY": {
+        "type": "integer",
+        "title": "Vertical Position (%)",
+        "minimum": 10,
+        "maximum": 90,
+        "default": 50
+      }
+    },
+    "required": [
+      "text"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+	Tools = ordered() {
+		VQ_042_Highlight___Shadow_Recovery_Balanced_Rec_ = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Dynamic range balancing for bright shaders & explosions.", },
+				MainInput1 = InstanceInput { SourceOp = "ColorStage", Source = "Input", },
+				InputStrength = InstanceInput { SourceOp = "ColorStage", Source = "Blend", Name = "Overall Strength", Default = 1.0, },
+				InputContrast = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBContrast", Name = "Contrast / Clarity", Default = 1.06, },
+				InputSaturation = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBSaturation", Name = "Vibrance / Saturation", Default = 1.12, },
+				InputGamma = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBGamma", Name = "Midtone / Dark Lift", Default = 1.05, },
+				InputGain = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBGain", Name = "Highlight Gain", Default = 0.98, },
+				InputSharpen = InstanceInput { SourceOp = "DetailStage", Source = "Amount", Name = "Edge Detail / Sharpen", Default = 0.22, },
+				InputGlow = InstanceInput { SourceOp = "GlowFinish", Source = "Gain", Name = "Cinematic Bloom", Default = 0.0, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "GlowFinish", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				ColorStage = ColorCorrector {
+					NameSet = true,
+					Inputs = {
+						MasterRGBContrast = Input { Value = 1.06, },
+						MasterRGBGamma = Input { Value = 1.05, },
+						MasterRGBGain = Input { Value = 0.98, },
+						MasterRGBLift = Input { Value = 0.0, },
+						MasterRGBSaturation = Input { Value = 1.12, },
+						MasterRedGain = Input { Value = 1.0, },
+						MasterGreenGain = Input { Value = 1.0, },
+						MasterBlueGain = Input { Value = 1.0, },
+						Blend = Input { Value = 1.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+				DetailStage = UnsharpMask {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "ColorStage", Source = "Output", },
+						Amount = Input { Value = 0.22, },
+						Size = Input { Value = 1.6, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 140, 16 }, },
+				},
+				GlowFinish = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "DetailStage", Source = "Output", },
+						Threshold = Input { Value = 0.72, },
+						Gain = Input { Value = 0.0, },
+						XGlowSize = Input { Value = 14.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 280, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "VQ_042_Highlight___Shadow_Recovery_Balanced_Rec_"
+}

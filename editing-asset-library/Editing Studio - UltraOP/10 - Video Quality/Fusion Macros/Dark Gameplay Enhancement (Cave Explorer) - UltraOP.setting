@@ -1,0 +1,59 @@
+{
+	Tools = ordered() {
+		VQ_013_Dark_Gameplay_Enhancement_Cave_Explorer = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Comments = Input { Value = "Shadow lift for dark caves, night raids & horror without washing blacks.", },
+				MainInput1 = InstanceInput { SourceOp = "ColorStage", Source = "Input", },
+				InputStrength = InstanceInput { SourceOp = "ColorStage", Source = "Blend", Name = "Overall Strength", Default = 1.0, },
+				InputContrast = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBContrast", Name = "Contrast / Clarity", Default = 1.08, },
+				InputSaturation = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBSaturation", Name = "Vibrance / Saturation", Default = 1.12, },
+				InputGamma = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBGamma", Name = "Midtone / Dark Lift", Default = 1.15, },
+				InputGain = InstanceInput { SourceOp = "ColorStage", Source = "MasterRGBGain", Name = "Highlight Gain", Default = 1.02, },
+				InputSharpen = InstanceInput { SourceOp = "DetailStage", Source = "Amount", Name = "Edge Detail / Sharpen", Default = 0.25, },
+				InputGlow = InstanceInput { SourceOp = "GlowFinish", Source = "Gain", Name = "Cinematic Bloom", Default = 0.0, },
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput { SourceOp = "GlowFinish", Source = "Output", },
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 }, },
+			Tools = ordered() {
+				ColorStage = ColorCorrector {
+					NameSet = true,
+					Inputs = {
+						MasterRGBContrast = Input { Value = 1.08, },
+						MasterRGBGamma = Input { Value = 1.15, },
+						MasterRGBGain = Input { Value = 1.02, },
+						MasterRGBLift = Input { Value = -0.01, },
+						MasterRGBSaturation = Input { Value = 1.12, },
+						MasterRedGain = Input { Value = 1.0, },
+						MasterGreenGain = Input { Value = 1.0, },
+						MasterBlueGain = Input { Value = 1.0, },
+						Blend = Input { Value = 1.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16 }, },
+				},
+				DetailStage = UnsharpMask {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "ColorStage", Source = "Output", },
+						Amount = Input { Value = 0.25, },
+						Size = Input { Value = 1.6, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 140, 16 }, },
+				},
+				GlowFinish = SoftGlow {
+					NameSet = true,
+					Inputs = {
+						Input = Input { SourceOp = "DetailStage", Source = "Output", },
+						Threshold = Input { Value = 0.72, },
+						Gain = Input { Value = 0.0, },
+						XGlowSize = Input { Value = 14.0, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 280, 16 }, },
+				},
+			},
+		},
+	},
+	ActiveTool = "VQ_013_Dark_Gameplay_Enhancement_Cave_Explorer"
+}

@@ -1,0 +1,24 @@
+// Dark Gameplay Enhancement (Caves / Horror / Night) — UltraOP DCTL
+DEFINE_UI_PARAMS(caveBoost, Dark Lift, DCTLUI_SLIDER_FLOAT, 0.25, 0.0, 1.0, 0.01)
+DEFINE_UI_PARAMS(blackAnchor, Black Floor Protection, DCTLUI_SLIDER_FLOAT, 0.03, 0.0, 0.2, 0.005)
+DEFINE_UI_PARAMS(chromaClean, Dark Chroma Clamp, DCTLUI_SLIDER_FLOAT, 0.25, 0.0, 1.0, 0.01)
+
+__DEVICE__ float3 transform(int p_Width, int p_Height, int p_X, int p_Y, float p_R, float p_G, float p_B)
+{
+    float luma = 0.2126f * p_R + 0.7152f * p_G + 0.0722f * p_B;
+    float weight = _powf(_fmaxf(1.0f - luma, 0.0f), 2.5f) * _fminf(luma / _fmaxf(blackAnchor, 0.001f), 1.0f);
+    float gain = 1.0f + caveBoost * 2.0f * weight;
+
+    float r = p_R * gain;
+    float g = p_G * gain;
+    float b = p_B * gain;
+
+    // Reduce noisy color speckles in deep shadows
+    float newLuma = 0.2126f * r + 0.7152f * g + 0.0722f * b;
+    float desat = chromaClean * _powf(_fmaxf(1.0f - luma * 3.0f, 0.0f), 2.0f);
+    r = r + (newLuma - r) * desat;
+    g = g + (newLuma - g) * desat;
+    b = b + (newLuma - b) * desat;
+
+    return make_float3(_fminf(_fmaxf(r, 0.0f), 1.0f), _fminf(_fmaxf(g, 0.0f), 1.0f), _fminf(_fmaxf(b, 0.0f), 1.0f));
+}

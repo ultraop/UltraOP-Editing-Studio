@@ -1,0 +1,119 @@
+{
+  "$schema": "https://ograf.ebu.io/v1/specification/json-schemas/graphics/schema.json",
+  "id": "rb-pet-common",
+  "version": "1.0.0",
+  "name": "Roblox Pet Reveal (Rare) \u2014 UltraOP",
+  "description": "Roblox Pet Reveal animated UI popup with glossy badge & custom image slot.",
+  "author": {
+    "name": "UltraOP Editing Studio"
+  },
+  "main": "rb-pet-common.js",
+  "v_bmd": {
+    "duration": 4.5
+  },
+  "stepCount": 1,
+  "supportsRealTime": false,
+  "supportsNonRealTime": true,
+  "actionDurations": [
+    {
+      "type": "playAction",
+      "duration": 380
+    },
+    {
+      "type": "updateAction",
+      "duration": 0
+    },
+    {
+      "type": "stopAction",
+      "duration": 320
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "badge": {
+        "type": "string",
+        "title": "Badge Tag",
+        "gddType": "single-line",
+        "default": "RARE"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Headline",
+        "gddType": "single-line",
+        "default": "RARE PET HATCHED!"
+      },
+      "subtext": {
+        "type": "string",
+        "title": "Subtitle",
+        "gddType": "single-line",
+        "default": "Cyber Fox \u2022 +45% Luck"
+      },
+      "customIcon": {
+        "type": "string",
+        "title": "Custom Avatar / Pet / Item PNG",
+        "gddType": "file-path/image-path",
+        "default": ""
+      },
+      "accentColor": {
+        "type": "string",
+        "title": "Accent Color",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#38bdf8"
+      },
+      "cardBg": {
+        "type": "string",
+        "title": "Card Background",
+        "gddType": "color-rrggbb",
+        "pattern": "^#[0-9a-f]{6}$",
+        "default": "#0c4a6e"
+      },
+      "position": {
+        "type": "string",
+        "title": "Screen Position",
+        "gddType": "select",
+        "enum": [
+          "top",
+          "center",
+          "bottom"
+        ],
+        "gddOptions": {
+          "labels": {
+            "top": "Top Center",
+            "center": "Center",
+            "bottom": "Bottom Center"
+          }
+        },
+        "default": "center"
+      },
+      "bounceStrength": {
+        "type": "number",
+        "title": "Pop Strength",
+        "minimum": 0.2,
+        "maximum": 1.8,
+        "default": 1.0
+      }
+    },
+    "required": [
+      "heading"
+    ]
+  },
+  "renderRequirements": [
+    {
+      "resolution": {
+        "width": {
+          "ideal": 1920
+        },
+        "height": {
+          "ideal": 1080
+        }
+      },
+      "frameRate": {
+        "ideal": 60
+      },
+      "accessToPublicInternet": false
+    }
+  ]
+}
